@@ -1,22 +1,14 @@
 {
- "stand": "2026-12-01T23:17:31.391Z",
+ "stand": "2026-12-03T04:26:06.195Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 84
+   "anzahl": 85
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/kreismitgliederversammlung-bremen-ost-3/",
-   "ort": "Bürgerhaus Hemelingen (Raum Hemelingen), Godehardstr. 4, 28309 Bremen",
-   "titel": "Kreismitgliederversammlung Bremen-Ost",
-   "start": "2026-12-02T19:00:00",
-   "ende": "2026-12-02T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/lag-umwelt-3/",
    "ort": "tba",
@@ -255,6 +247,14 @@
    "titel": "Stadtteilgruppe Horn-Lehe",
    "start": "2026-12-16T19:00:00",
    "ende": "2026-12-16T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-oberneuland-2/",
+   "ort": "Kutscherstube, Lür-Kropp-Hof, Rockwinkeler Landstr. 5",
+   "titel": "Stadtteilgruppe Oberneuland",
+   "start": "2026-12-16T19:30:00",
+   "ende": "2026-12-16T21:30:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -502,6 +502,14 @@
    "ort": "Bürgerhaus Weserterrassen",
    "titel": "Beiratslistenaufstellung Mitte/Östliche Vorstadt",
    "start": "2027-01-26T19:00:00",
+   "ende": "2027-01-26T22:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/bier-mit-banaszak-in-bremerhaven-ihr-die-fragen-felix-die-rechnung/",
+   "ort": "Quartier 159, Bürgermeister-Smidt-Straße 159, 27568 Bremerhaven",
+   "titel": "Bier mit Banaszak in Bremerhaven – Ihr die Fragen. Felix die Rechnung!",
+   "start": "2027-01-26T20:00:00",
    "ende": "2027-01-26T22:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
