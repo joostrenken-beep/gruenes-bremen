@@ -1,62 +1,14 @@
 {
- "stand": "2026-12-03T04:26:06.195Z",
+ "stand": "2026-12-04T05:38:29.626Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 85
+   "anzahl": 80
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/lag-umwelt-3/",
-   "ort": "tba",
-   "titel": "LAG Umwelt",
-   "start": "2026-12-03T17:30:00",
-   "ende": "2026-12-03T19:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-vahr-4/",
-   "ort": "Ort auf Nachfrage",
-   "titel": "Stadtteilgruppe Vahr",
-   "start": "2026-12-03T18:00:00",
-   "ende": "2026-12-03T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/gruene-jugend-3/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "Grüne Jugend",
-   "start": "2026-12-03T18:30:00",
-   "ende": "2026-12-03T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/lag-kultur/",
-   "ort": "Bremer Presseclub, Schnoor",
-   "titel": "LAG Kultur",
-   "start": "2026-12-03T18:30:00",
-   "ende": "2026-12-03T20:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/lag-frauenpolitik-6/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Frauenpolitik",
-   "start": "2026-12-03T19:00:00",
-   "ende": "2026-12-03T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/lag-kinder-jugend-familie/",
-   "ort": "Paulaners am Wehrschloss, Hastedter Osterdeich 230",
-   "titel": "LAG Kinder, Jugend & Familie",
-   "start": "2026-12-03T19:30:00",
-   "ende": "2026-12-03T21:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/jahresausklang-bremerhaven/",
    "ort": "Grünes Büro Bremerhaven",
@@ -282,14 +234,6 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/lag-wissenschaft-hochschulen-3/",
-   "ort": "tba",
-   "titel": "LAG Wissenschaft & Hochschulen",
-   "start": "2026-12-17T20:00:00",
-   "ende": "2026-12-17T22:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
    "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-2/",
    "ort": "Siehe Tagesordnung im Grünen Netz",
    "titel": "Landesvorstandssitzung",
@@ -303,30 +247,6 @@
    "titel": "Stadtteilgruppe Burglesum",
    "start": "2026-12-21T19:30:00",
    "ende": "2026-12-21T21:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/gruene-jugend-6/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "Grüne Jugend",
-   "start": "2026-12-24T18:30:00",
-   "ende": "2026-12-24T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-12/",
-   "ort": "Siehe Tagesordnung im Grünen Netz",
-   "titel": "Landesvorstandssitzung",
-   "start": "2026-12-28T18:00:00",
-   "ende": "2026-12-28T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/gruene-jugend-7/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "Grüne Jugend",
-   "start": "2026-12-31T18:30:00",
-   "ende": "2026-12-31T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -367,6 +287,14 @@
    "titel": "Stadtteilgruppe Horn-Lehe",
    "start": "2027-01-11T19:00:00",
    "ende": "2027-01-11T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-hemelingen-2/",
+   "ort": "Bürgerhaus Hemelingen, Godehardstr. 4, im Raum Hastedt im Erdgeschoss",
+   "titel": "Stadtteilgruppe Hemelingen",
+   "start": "2027-01-12T19:00:00",
+   "ende": "2027-01-12T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -586,6 +514,22 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/gruene-jugend-2/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "Grüne Jugend",
+   "start": "2027-02-11T18:30:00",
+   "ende": "2027-02-11T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-3/",
+   "ort": "Siehe Tagesordnung im Grünen Netz",
+   "titel": "Landesvorstandssitzung",
+   "start": "2027-02-15T18:00:00",
+   "ende": "2027-02-15T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/buergerinnen-sprechstunde-mit-henrike-mueller/",
    "ort": "Schwachhausen, tba",
    "titel": "Bürger*innen-Sprechstunde mit Henrike Müller",
@@ -599,6 +543,14 @@
    "titel": "LAG Europa, Frieden & Internationales",
    "start": "2027-02-16T19:30:00",
    "ende": "2027-02-16T21:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/gruene-jugend-12/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "Grüne Jugend",
+   "start": "2027-02-18T18:30:00",
+   "ende": "2027-02-18T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -623,6 +575,14 @@
    "titel": "Klönschnack Links der Weser",
    "start": "2027-02-24T19:00:00",
    "ende": "2027-02-24T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/gruene-jugend-6/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "Grüne Jugend",
+   "start": "2027-02-25T18:30:00",
+   "ende": "2027-02-25T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {

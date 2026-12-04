@@ -1,17 +1,17 @@
 {
- "stand": "2026-12-03T04:26:04.560Z",
+ "stand": "2026-12-04T05:38:28.127Z",
  "quellen": [
   {
    "id": "bub",
    "name": "buten un binnen",
    "ok": true,
-   "anzahl": 35
+   "anzahl": 33
   },
   {
    "id": "wk-bremen",
    "name": "Weser-Kurier",
-   "ok": true,
-   "anzahl": 15
+   "ok": false,
+   "fehler": "HTTP 404"
   },
   {
    "id": "wk-politik",
@@ -51,6 +51,896 @@
   }
  ],
  "meldungen": [
+  {
+   "id": "1654ed177469",
+   "titel": "Bremer Parks gehen bei nächster Bürgerpark-Tombola leer aus",
+   "teaser": "Grund ist ein Wechsel in der Geschäftführung der Tombola — der Überschuss geht demnach offenbar komplett für eine geplante Doppelbesetzung der Führungsspitze drauf.",
+   "datum": "2026-12-04T06:18:54.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/buergerpark-tombola-bremen-116.html",
+   "erfasst": "2026-12-04T05:38:21.602Z",
+   "themenfeld": "umwelt",
+   "score": 15,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Park · ohne Politikbezug",
+   "treffer": [
+    "Park"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "28dcd81ed91d",
+   "titel": "Wegen Doppelspitze: Kein Geld für Bremer Parks bei Bürgerpark-Tombola",
+   "teaser": "Grund dafür ist ein Wechsel in der Geschäftsführung der Tombola. Der Erlös 2027 geht offenbar komplett für die geplante Doppelbesetzung der Führungsspitze drauf.",
+   "datum": "2026-12-04T06:15:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-buergerpark-tombola-parks-kein-geld-100.html",
+   "erfasst": "2026-12-04T05:38:21.612Z",
+   "themenfeld": "umwelt",
+   "score": 15,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Park · ohne Politikbezug",
+   "treffer": [
+    "Park"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "8f90b70473ef",
+   "titel": "Doppel-Geschäftsführung kostet Bürgerpark 2027 die Tombola-Einnahmen",
+   "teaser": "Um den Wechsel an der Spitze der Bürgerparktombola reibungslos zu gestalten, soll es ein Jahr lang zwei Geschäftsführer geben. Mangels Masse fällt die Ausschüttung des Reingewinns deshalb aus.",
+   "datum": "2026-12-04T05:17:03.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/buergerparktombola-bremen-zwei-geschaeftsfuehrer-keine-ausschuettung-doc88qlmxy6ppv1rjx31x",
+   "erfasst": "2026-12-04T05:38:23.523Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "2c4163ba1384",
+   "titel": "Bremen: Högl fordert Einhaltung der Zusagen an afghanische Ortskräfte",
+   "teaser": "Bremens Innensenatorin Eva Högl macht sich in Hamburg dafür stark, gegebene Versprechen an Ortskräfte einzuhalten. Viele warten noch in Pakistan. Die Zusagen sollen eingelöst werden.",
+   "datum": "2026-12-04T04:00:00.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/bremen-hoegl-fordert-einhaltung-der-zusagen-an-afghanische-ortskraefte-doc88qly0gulyabuoa3bas",
+   "erfasst": "2026-12-04T05:38:23.523Z",
+   "themenfeld": "politik",
+   "score": 25,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Senat",
+   "treffer": [
+    "Senat"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d9526626a13c",
+   "titel": "Affenversuche in Bremen enden 2030: Ein Schlussstrich ohne Sieger",
+   "teaser": "Die Affenversuche in Bremen enden, doch das ist kein Sieg der Politik. Der Konflikt bleibt ungelöst, und die Forschung dürfte anderswo weitergehen, meint Tanja Krämer.",
+   "datum": "2026-12-04T04:00:00.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/affenversuche-bremen-enden-2030-kein-sieg-nur-ein-schlussstrich-doc88q24bn8bfrmy6e1lhf",
+   "erfasst": "2026-12-04T05:38:23.523Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "a27201258882",
+   "titel": "Warum Bremen vom Stabilitätsrat einen Tadel erhält",
+   "teaser": "Bremen muss bei wichtigen Haushaltskennzahlen aus dem roten Bereich herauskommen. Diese Mahnung kommt erneut vom Stabilitätsrat von Bund und Ländern. Die Tendenz geht aber gerade in die umgekehrte Richtung.",
+   "datum": "2026-12-04T04:00:00.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/haushaltssanierung-stabilitaetsrat-tadelt-bremen-doc88qppi266ox8sy6civa",
+   "erfasst": "2026-12-04T05:38:23.523Z",
+   "themenfeld": "politik",
+   "score": 35,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Haushalt",
+   "treffer": [
+    "Haushalt"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "fd4f9b61174e",
+   "titel": "Neuer Chef muss in Aufgabe hineinwachsen können",
+   "teaser": "Doppelte Geschäftsführung, bis sich die Nachfolge eingearbeitet hat: Für viele mag das nach Verschwendung klingen. In Wahrheit sind solche Bedingungen überall wünschenswert, wo Erfolg zählt, meint Justus Randt.",
+   "datum": "2026-12-04T04:00:00.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/kommentar-neuer-tombola-chef-muss-in-aufgabe-hineinwachsen-koennen-doc88qogrxl36sb8hls6yc",
+   "erfasst": "2026-12-04T05:38:23.524Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "7e6f64bdac68",
+   "titel": "Feuerwehr Bremerhaven muss brennenden Lkw löschen",
+   "teaser": "Das Feuer war in der Lastwagen-Werkstatt eines Autohauses ausgebrochen. Der Brand war schnell unter Kontrolle, Verletzte gab es offenbar nicht.",
+   "datum": "2026-12-03T21:06:29.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/feuerwehr-bremerhaven-einsatz-100.html",
+   "erfasst": "2026-12-04T05:38:21.614Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "6b96ee753769",
+   "titel": "Bremerhavener Feuerwehr löscht Brand in Lkw-Werkstatt",
+   "teaser": "Das Feuer war dem Gelände eines Autohauses in Geestemünde ausgebrochen. Die Brandursache ist aktuell noch unklar, Verletzte gab es offenbar nicht.",
+   "datum": "2026-12-03T20:55:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/brand-autohaus-bremerhaven-100.html",
+   "erfasst": "2026-12-04T05:38:21.615Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "03968fdccdd3",
+   "titel": "Promis und Fabelwesen auf dem Bremer Weihnachtsmarkt",
+   "teaser": "Beim Weihnachtswunder von Radio Bremen treten bekannte Musiker auf dem Domshof auf. Währenddessen begeben wir uns auf einen Rundgang über den Bremer Weihnachtsmarkt.",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-wochenserie-weihnachten-weihnachtswunder-prominenz-schalte-100.html",
+   "erfasst": "2026-12-04T05:38:21.616Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "7881e72b4386",
+   "titel": "buten un binnen vom 3. Dezember",
+   "teaser": "Feuer in Bremer Krankenhaus || CDU und FDP klagen gegen Zivilklausel in Bremen || Abrisspläne für Parkhaus-Mitte vorgestellt",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/butenunbinnen-11396.html",
+   "erfasst": "2026-12-04T05:38:21.616Z",
+   "themenfeld": "politik",
+   "score": 29,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: CDU, FDP, Park",
+   "treffer": [
+    "CDU",
+    "FDP",
+    "Park"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "39fb1fc3886a",
+   "titel": "buten un binnen Kompakt vom 3. Dezember",
+   "teaser": "Video von FDP-Chef Thore Schäck bleibt verboten || Bremer Tafel nach Hastedt gezogen",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-nachrichten-kompakt-106.html",
+   "erfasst": "2026-12-04T05:38:21.616Z",
+   "themenfeld": "politik",
+   "score": 13,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: FDP",
+   "treffer": [
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "1cbc6c336ac7",
+   "titel": "\"Gegen die Angst\": Klimajournalistin Louisa Schneider über Kipppunkte",
+   "teaser": "Die Aktivistin hat sich für ein Projekt von Greenpeace auf die Reise zu fünf Kipppunkten gemacht. Anderthalb Jahre war sie unterwegs – und ist auch bei uns zu Gast im Studio.",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-klima-aktivistin-greenpeace-interview-100.html",
+   "erfasst": "2026-12-04T05:38:21.616Z",
+   "themenfeld": "umwelt",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Klima · ohne Politikbezug",
+   "treffer": [
+    "Klima"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "665da4e01783",
+   "titel": "Bremer Raketenstufe soll ohne Treibstoff landen",
+   "teaser": "Das Deutsche Zentrum für Luft- und Raumfahrt will in Australien testen, ob eine 380-Kilo-Raketenstufe wie ein Segelflieger zurück zur Erde gleiten und mehrfach genutzt werden kann.",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-raketen-froschung-dlr-innovation-100.html",
+   "erfasst": "2026-12-04T05:38:21.617Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "301a28462afc",
+   "titel": "CDU und FDP klagen gegen Zivilklausel in Bremen",
+   "teaser": "Die CDU und FDP in der Bremischen Bürgerschaft wollen die Zivilklausel mit einer Klage vor dem Staatsgerichtshof zu Fall bringen. Die beiden Parteien halten die Regel für verfassungswidrig, weil sie die Wissenschaftsfreiheit einschränke.",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-klage-zivilklausel-cdu-fdp-hochschulgesetz-100.html",
+   "erfasst": "2026-12-04T05:38:21.617Z",
+   "themenfeld": "politik",
+   "score": 58,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft, CDU, FDP",
+   "treffer": [
+    "Bürgerschaft",
+    "CDU",
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "a9fa87e51e2d",
+   "titel": "Wie das Ende des Parkhauses Mitte in Bremen die Anlieger verunsichert",
+   "teaser": "Die Abrissarbeiten in der Innenstadt beginnen im Januar. Die Geschäftsleute in den umliegenden Straßen fürchten weniger Laufkundschaft und Probleme durch die jahrelange Baustelle.",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-parkhaus-mitte-abriss-anlieger-100.html",
+   "erfasst": "2026-12-04T05:38:21.617Z",
+   "themenfeld": "politik",
+   "score": 31,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Innenstadt, Park",
+   "treffer": [
+    "Innenstadt",
+    "Park"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "6bf4b536442b",
+   "titel": "Brandstiftung mit Todesfolge? Ermittlungen nach Klinik-Brand in Bremen",
+   "teaser": "Bei einem Brand im Bremer Klinikum Links der Weser ist ein Mensch ums Leben gekommen. Sieben weitere Patienten wurden verletzt.",
+   "datum": "2026-12-03T19:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/bremen-krankenhaus-brand-ldw-kripo-100.html",
+   "erfasst": "2026-12-04T05:38:21.617Z",
+   "themenfeld": "umwelt",
+   "score": 10,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Weser · ohne Politikbezug",
+   "treffer": [
+    "Weser"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "980171061b30",
+   "titel": "Das Wetter für den 4. Dezember",
+   "teaser": "Der Rest der Woche wird neblig, eher trüb und außerdem saukalt. Mit Minuswerten in der Nacht und Glätte auf den Straßen.",
+   "datum": "2026-12-03T18:13:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/videos/wetter-16346.html",
+   "erfasst": "2026-12-04T05:38:21.617Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "04f1cbf2019d",
+   "titel": "Bremer CDU und FDP wollen Streit um Zivilklausel vor Gericht klären",
+   "teaser": "Beide Parteien halten das Verbot von militärischer Forschung an Bremer Hochschulen für verfassungswidrig. Das wollen sie jetzt vom Staatsgerichtshof klären lassen.",
+   "datum": "2026-12-03T18:07:44.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/zivilklausel-bremen-staatsgerichtshof-100.html",
+   "erfasst": "2026-12-04T05:38:21.618Z",
+   "themenfeld": "politik",
+   "score": 45,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Schule, CDU, FDP",
+   "treffer": [
+    "Schule",
+    "CDU",
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "cc106b8bcc4c",
+   "titel": "Militärforschung an Bremer Uni? CDU und FDP wollen Zivilklausel kippen",
+   "teaser": "Die Parteien halten das Verbot von militärischer Forschung an Bremer Hochschulen für verfassungswidrig. Den Klausel-Streit wollen sie nun vom Staatsgerichtshof klären lassen.",
+   "datum": "2026-12-03T18:07:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-unis-zivilklausel-streit-staatsgerichtshof-100.html",
+   "erfasst": "2026-12-04T05:38:21.618Z",
+   "themenfeld": "politik",
+   "score": 45,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Schule, CDU, FDP",
+   "treffer": [
+    "Schule",
+    "CDU",
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "95d0d39951ad",
+   "titel": "16 Monate nach Pyro-Nacht im Steintor: Polizei steht vor der Tür",
+   "teaser": "Vermummte zogen im Juli 2025 mit Böllern durchs Viertel. Nun bestätigt die Staatsanwaltschaft eine Hausdurchsuchung und ermittelt wegen Landfriedensbruchs.",
+   "datum": "2026-12-03T17:47:49.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/razzia-pyro-ermittlungen-bremen-100.html",
+   "erfasst": "2026-12-04T05:38:21.618Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "81b6772b9c56",
+   "titel": "CDU und FDP klagen gegen Bremens Zivilklausel im Hochschulgesetz",
+   "teaser": "Die beiden Fraktionen zweifeln an der Rechtmäßigkeit der Zivilklausel. Nachdem ein parlamentarischer Versuch zur Abschaffung scheiterte, schlagen sie nun den juristischen Weg ein. Was genau sich ändern soll.",
+   "datum": "2026-12-03T17:06:27.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/cdu-und-fdp-klagen-gegen-bremens-zivilklausel-im-hochschulgesetz-doc88qnmacnl14yhael482",
+   "erfasst": "2026-12-04T05:38:23.524Z",
+   "themenfeld": "politik",
+   "score": 35,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: CDU, FDP",
+   "treffer": [
+    "CDU",
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "7f9ce05c3b11",
+   "titel": "Im Interesse junger Bremerhavener: Neues Jugendparlament ist gewählt",
+   "teaser": "Rund 1.000 Schüler haben ihre Vertreter für das dritte Jugendparlament der Stadt bestimmt. Sie reden nun bei Politik, Projekten und Aktionen für Jugendliche mit.",
+   "datum": "2026-12-03T16:48:49.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/bremerhaven-jugendparlament-neu-gewaehlt-102.html",
+   "erfasst": "2026-12-04T05:38:21.618Z",
+   "themenfeld": "bildung",
+   "score": 55,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Jugendliche, Schüler, Bremerhaven",
+   "treffer": [
+    "Jugendliche",
+    "Schüler",
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "e036d7e10736",
+   "titel": "37 junge Bremerhavener ziehen ins neue Jugendparlament ein",
+   "teaser": "Rund 1.000 Schüler haben ihre Vertreter für das dritte Jugendparlament der Stadt bestimmt. Diese reden nun bei Politik, Projekten und Aktionen für Jugendliche mit.",
+   "datum": "2026-12-03T16:48:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremerhaven-jugendparlament-neu-gewaehlt-100.html",
+   "erfasst": "2026-12-04T05:38:21.618Z",
+   "themenfeld": "bildung",
+   "score": 55,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Jugendliche, Schüler, Bremerhaven",
+   "treffer": [
+    "Jugendliche",
+    "Schüler",
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "da620a4b9e95",
+   "titel": "Hermann-Fortmann-Straße: Falschparker sorgen für heikle Manöver",
+   "teaser": "Ein Nordbremer kritisiert die Lage an der Hermann-Fortmann-Straße: Wegen parkender Autos müssten Fahrer immer wieder in den Gegenverkehr ausweichen. Und das, obwohl dort ein Halteverbot gilt.",
+   "datum": "2026-12-03T16:45:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-vegesack/hermann-fortmann-strasse-falschparker-sorgen-fuer-heikle-manoever-doc88mzlop2k8z1e8wi2mmp",
+   "erfasst": "2026-12-04T05:38:23.693Z",
+   "themenfeld": "umwelt",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Verkehr, Park · ohne Politikbezug",
+   "treffer": [
+    "Verkehr",
+    "Park"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "8a32bba87e99",
+   "titel": "Aus dem Restaurant \"Alhan\" in Lesum wird das \"La Barra\"",
+   "teaser": "In Lesum beginnt ein neues gastronomisches Kapitel: Das Restaurant \"Alhan\" schließt und macht Platz für das \"La Barra\". Die bisherige Betreiberin Serin Mustapha übergibt an ihre Freundin Jathika Kulasingam.",
+   "datum": "2026-12-03T16:45:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-burglesum/gastronomie-wechsel-in-bremen-lesum-alhan-wird-zu-la-barra-doc88pmqc8uyp51egjvx4t9",
+   "erfasst": "2026-12-04T05:38:23.694Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "e94ea13d2f93",
+   "titel": "Blumenthals Bildungsbilanz: Behörde will Zahlen und Pläne vorstellen",
+   "teaser": "Wie entwickeln sich die Schülerzahlen in Blumenthal – und was bedeuten sie für die Schulstandorte? Antworten will jetzt die Behörde geben. Es ist nicht das einzige Thema der Beiratspolitiker im Dezember.",
+   "datum": "2026-12-03T16:45:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-blumenthal/bremen-blumenthal-welche-themen-im-beirat-wichtig-werden-doc88qmddezp7n6rdvualm",
+   "erfasst": "2026-12-04T05:38:23.694Z",
+   "themenfeld": "bildung",
+   "score": 59,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Bildung, Beirat, Schüler",
+   "treffer": [
+    "Bildung",
+    "Beirat",
+    "Schüler"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "c77e19250f31",
+   "titel": "Was die Neue Strandlust bieten wird und wer die neuen Pächter sind",
+   "teaser": "Wie wird das Gastrokonzept der Neuen Strandlust sein – und wer setzt es um? Jetzt gibt es Antworten. Zu Besuch in einem Hotelrestaurant, das die ausgewählten Pächter seit Jahren führen. Und das Blaupause ist.",
+   "datum": "2026-12-03T16:35:15.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-vegesack/bremen-vegesack-was-besucher-der-neuen-strandlust-erwartet-doc88p4j752qp514hyrxj1f",
+   "erfasst": "2026-12-03T04:25:58.424Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "b4b3ac33affa",
+   "titel": "Zeitenwende an Bremer Hochschulen: Forschung auch für kriegerische Zwecke",
+   "teaser": "CDU und FDP wollen in Bremen die Zivilklausel abschaffen. Und die grüne Senatorin, die deren gesetzliche Festschreibung einst initiiert hatte, auch. mehr...",
+   "datum": "2026-12-03T16:31:00.000Z",
+   "quelle": "taz Bremen",
+   "quelleId": "taz-bremen",
+   "link": "https://taz.de/Zeitenwende-an-Bremer-Hochschulen/!6235642/",
+   "erfasst": "2026-12-04T05:38:25.062Z",
+   "themenfeld": "bildung",
+   "score": 76,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Schule, Senat, CDU, FDP · Grünen-Bezug",
+   "treffer": [
+    "Schule",
+    "Senat",
+    "CDU",
+    "FDP",
+    "Grüne"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "c3d5ea9a7a02",
+   "titel": "Viel Aufwand, wenig Lohn: Warum Kreative trotzdem auf Märkten stehen",
+   "teaser": "Auf den Weihnachtsmärkten in Schwanewede und Lesum locken neben Glühwein und Schmalzkuchen auch kunsthandwerkliche Arbeiten. Zwei Aussteller erzählen, warum sie dabei sind.",
+   "datum": "2026-12-03T16:30:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/landkreis-osterholz/gemeinde-schwanewede/weihnachtsmaerkte-warum-kreative-in-schwanewede-und-lesum-dabei-sind-doc88p3az2hux41d7socajf",
+   "erfasst": "2026-12-04T05:38:23.694Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d16a02642c03",
+   "titel": "Blumenthaler SV ist zum Siegen verdammt",
+   "teaser": "Um in der Fußball-Bremen-Liga eine Chance auf eine erfolgreiche Titelverteidigung zu bewahren, ist der Blumenthaler SV am Sonntag ab 13 Uhr auch beim TuS Schwachhausen zum Siegen verdammt.",
+   "datum": "2026-12-03T16:20:53.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-vegesack/bremen-liga-blumenthaler-sv-ist-zum-siegen-verdammt-doc88qqb4ro39et1n9w929",
+   "erfasst": "2026-12-04T05:38:23.694Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "4d5f254477b2",
+   "titel": "Krankenhaus-Feuer in Bremen: Anwohner schildern Brandnacht",
+   "teaser": "Ein Feuer im Bremer Klinikum Links der Weser endete tödlich. Am Tag danach ermittelt die Polizei wegen Brandstiftung mit Todesfolge. Anwohner zeigen sich betroffen.",
+   "datum": "2026-12-03T16:20:06.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-neustadt/brand-im-klinikum-links-der-weser-in-bremen-ein-toter-doc88qnej1zkci19si2t4h3",
+   "erfasst": "2026-12-04T05:38:23.694Z",
+   "themenfeld": "umwelt",
+   "score": 10,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Weser · ohne Politikbezug",
+   "treffer": [
+    "Weser"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "f2e148942e18",
+   "titel": "Dein Audio-Update am 3. Dezember",
+   "teaser": "Was wegen der Klinikreform in Bremer Krankenhäusern künftig wegfallen könnte. : Erste Ermittlungsergebnisse nach dem Brand am Klinikum Links der Weser.",
+   "datum": "2026-12-03T16:17:32.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/audio-update-384.html",
+   "erfasst": "2026-12-04T05:38:21.618Z",
+   "themenfeld": "umwelt",
+   "score": 10,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Weser · ohne Politikbezug",
+   "treffer": [
+    "Weser"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "406b72b9b029",
+   "titel": "Tödliches Feuer in Bremer Klinikum: War es Brandstiftung?",
+   "teaser": "Bei dem Brand im Klinikum Links der Weser kam ein Patient ums Leben, sieben Menschen wurden verletzt. Ein Technikfehler als Ursache für das Feuer gilt als unwahrscheinlich.",
+   "datum": "2026-12-03T15:50:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-brand-klinik-ursache-krankenhaus-100.html",
+   "erfasst": "2026-12-04T05:38:21.619Z",
+   "themenfeld": "umwelt",
+   "score": 10,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Weser · ohne Politikbezug",
+   "treffer": [
+    "Weser"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "816c609c4ee4",
+   "titel": "Landgericht gibt Bremer Linken recht: FDP-Video muss offline bleiben",
+   "teaser": "FDP-Fraktionschef Schäck hatte in dem Video gesagt, Linken-Fraktionschefin Leonidakis habe in Berlin mit einem Clanchef gefeiert. Diese Behauptung ist falsch.",
+   "datum": "2026-12-03T15:25:19.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/video-fdp-streit-linke-100.html",
+   "erfasst": "2026-12-04T05:38:21.619Z",
+   "themenfeld": "politik",
+   "score": 35,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Linke, FDP",
+   "treffer": [
+    "Linke",
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "7c4a69e6b0e3",
+   "titel": "Landgericht gibt Bremer Linken recht: FDP-Video muss offline bleiben",
+   "teaser": "FDP-Fraktionschef Schäck sagte in dem Video, Linken-Fraktionschefin Leonidakis habe in Berlin mit einem Clanchef gefeiert. Diese Behauptung ist nach Ansicht des Gerichts falsch.",
+   "datum": "2026-12-03T15:25:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/gericht-streit-video-fdp-linke-bremen-100.html",
+   "erfasst": "2026-12-04T05:38:21.619Z",
+   "themenfeld": "politik",
+   "score": 35,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Linke, FDP",
+   "treffer": [
+    "Linke",
+    "FDP"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "fb0ff827cfac",
+   "titel": "Fahrradklimatest: In Bremen-Nord zeichnet sich Rekordbeteiligung ab",
+   "teaser": "Die Fahrradfreundlichkeit in Bremen-Nord bewertet der ADFC kritisch. Für die aktuelle Umfrage liegen doppelt so viele Fragebögen vor wie bei der Premiere.",
+   "datum": "2026-12-03T14:10:11.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-vegesack/bremen-nord-adfc-klagt-ueber-gefahren-und-stillstand-doc88pp7fyu1qe1h6ozle3z",
+   "erfasst": "2026-12-04T05:38:23.695Z",
+   "themenfeld": "umwelt",
+   "score": 47,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Klima, Fahrrad · ohne Politikbezug",
+   "treffer": [
+    "Klima",
+    "Fahrrad"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "4eea3b79f185",
+   "titel": "Tödliches Feuer in Bremer Klinikum: Polizei nennt neue Details",
+   "teaser": "Der verstorbene Patient war den Angaben zufolge 58 Jahre alt. Sieben weitere Patienten wurden verletzt. Warum der Brand im Klinikum Links der Weser ausbrach, wird ermittelt.",
+   "datum": "2026-12-03T13:29:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-brand-klinikum-links-der-weser-100.html",
+   "erfasst": "2026-12-03T04:25:57.135Z",
+   "themenfeld": "umwelt",
+   "score": 10,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Weser · ohne Politikbezug",
+   "treffer": [
+    "Weser"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "b8a48927853b",
+   "titel": "Lkw mit 6.000 Litern Frittieröl brennt auf A1 bei Wildeshausen",
+   "teaser": "Ein Sattelauflieger, der das Öl geladen hatte, war in Brand geraten. Der Fahrer konnte den Sattelschlepper noch rechtzeitig abkoppeln und blieb unverletzt.",
+   "datum": "2026-12-03T12:30:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/a-eins-lkw-brand-oel-100.html",
+   "erfasst": "2026-12-04T05:38:21.619Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "eb20c3ff423b",
+   "titel": "6.000 Liter Frittieröl brennen auf A1-Parkplatz bei Wildeshausen",
+   "teaser": "Ein Sattelauflieger, der das Öl geladen hatte, war in Brand geraten. Der Fahrer konnte den Sattelschlepper noch rechtzeitig abkoppeln und blieb unverletzt.",
+   "datum": "2026-12-03T12:29:39.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/a-eins-lkw-brand-oel-102.html",
+   "erfasst": "2026-12-04T05:38:21.619Z",
+   "themenfeld": "umwelt",
+   "score": 15,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Park · ohne Politikbezug",
+   "treffer": [
+    "Park"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "76d0c4874606",
+   "titel": "Bremer Kliniken warnen vor Folgen der Krankenhausreform",
+   "teaser": "In Bremen und Bremerhaven sollen Fachbereiche gestrichen werden. Kliniken fürchten schlechtere Versorgung, etwa bei Herz-OPs und Gelenk-Operationen.",
+   "datum": "2026-12-03T12:18:16.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/klinik-reform-bremen-bremerhaven-krankenhaeuser-100.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 13,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "6478211ed5bd",
+   "titel": "Klinikreform: Was in Bremer Krankenhäusern künftig wegfallen könnte",
+   "teaser": "In Bremen und Bremerhaven sollen im Rahmen der Krankenhausreform Fachbereiche gestrichen werden. Kliniken fürchten schlechtere Versorgung, etwa bei Herz-OPs und Gelenk-Operationen.",
+   "datum": "2026-12-03T12:18:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/klinik-reform-bremen-krankenhaeuser-bremerhaven-100.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 13,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "e7e3c66b4f71",
+   "titel": "Dein Audio-Update am 3. Dezember",
+   "teaser": "Ein Patient stirbt bei einem Feuer im Klinikum Links der Weser. Außerdem: CDU und FDP klagen gegen die Zivilklausel.",
+   "datum": "2026-12-03T10:30:37.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/audio-update-382.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 29,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: CDU, FDP, Weser",
+   "treffer": [
+    "CDU",
+    "FDP",
+    "Weser"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "08a7787df009",
+   "titel": "Feuer in der Bremer Altstadt – Polizei sucht Zeugen",
+   "teaser": "Nach einem Brand auf einem Hinterhof in der Bremer Altstadt sucht die Polizei Zeugen. Das Feuer schlug meterhoch an der Hauswand eines Mehrfamilienhauses empor. Verletzt wurde niemand.",
+   "datum": "2026-12-03T09:18:58.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-mitte/feuer-in-der-bremer-altstadt-polizei-sucht-zeugen-doc88qktl2h1si1h11scgrs",
+   "erfasst": "2026-12-04T05:38:23.695Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "077c08c4b5a2",
+   "titel": "Streit um Militärforschung: Opposition klagt gegen Bremer Zivilklausel",
+   "teaser": "Bislang dürfen die Hochschulen in Bremen und Bremerhaven aufgrund der sogenannten Zivilklausel nur zu friedlichen Zwecken forschen. CDU und FDP wollen das ändern.",
+   "datum": "2026-12-03T07:47:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/fdp-cdu-klage-zivilklausel-bremen-100.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 56,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Schule, Opposition, CDU, FDP",
+   "treffer": [
+    "Schule",
+    "Opposition",
+    "CDU",
+    "FDP",
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d2f2a0b73878",
+   "titel": "CDU und FDP klagen gegen Bremer Zivilklausel",
+   "teaser": "Bislang dürfen die Hochschulen in Bremen und Bremerhaven nur zu friedlichen Zwecken forschen. Die Bremer Oppositionsparteien wollen das ändern.",
+   "datum": "2026-12-03T07:45:55.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/klage-zivil-klausel-bremen-100.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 59,
+   "label": "Hoch",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Schule, CDU, FDP, Opposition",
+   "treffer": [
+    "Schule",
+    "CDU",
+    "FDP",
+    "Opposition",
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d61ec038677e",
+   "titel": "Ordnungsamt Bremerhaven filmt jetzt mit 45 Bodycams",
+   "teaser": "Seit November tragen alle Kräfte des Ordnungsdienstes in Bremerhaven Kameras am Körper. Es soll nur bei Konflikten gefilmt werden – und nur nach Ankündigung.",
+   "datum": "2026-12-03T06:55:40.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/bremerhaven-ordnungsamt-bodycam-104.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "eeb00b078340",
+   "titel": "Ordnungsamt Bremerhaven filmt jetzt mit 45 Bodycams",
+   "teaser": "Seit November tragen alle Kräfte des Ordnungsdienstes in Bremerhaven Kameras am Körper. Es soll nur bei Konflikten gefilmt werden – und nur nach Ankündigung.",
+   "datum": "2026-12-03T06:55:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremerhaven-ordnungsamt-bodycam-102.html",
+   "erfasst": "2026-12-04T05:38:21.620Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "250cca52d81c",
+   "titel": "Soll in Bremen weiter geböllert werden?",
+   "teaser": "Kurz vor dem Jahresende flammt die Debatte über ein Böllerverbot regelmäßig auf. Beim Bremerhavener Hersteller Comet geht es allerdings nur um das \"Was\" – nicht um das \"ob\".",
+   "datum": "2026-12-03T06:38:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-silvester-boeller-verletzungen-100.html",
+   "erfasst": "2026-12-04T05:38:21.621Z",
+   "themenfeld": "politik",
+   "score": 13,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
   {
    "id": "905d9eb188c8",
    "titel": "Überraschende Bilanz bei Unfallstatistik im Bremer Viertel",
@@ -376,24 +1266,6 @@
    "ausgeschlossen": false
   },
   {
-   "id": "4eea3b79f185",
-   "titel": "Ein Toter bei Brand im Bremer Klinikum Links der Weser",
-   "teaser": "Elf weitere Menschen wurden verletzt. Das Feuer war in einem Patientenzimmer ausgebrochen. Die betroffene Station musste geräumt werden.",
-   "datum": "2026-12-02T21:55:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/bremen-brand-klinikum-links-der-weser-100.html",
-   "erfasst": "2026-12-03T04:25:57.135Z",
-   "themenfeld": "umwelt",
-   "score": 15,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Weser · ohne Politikbezug",
-   "treffer": [
-    "Weser"
-   ],
-   "ausgeschlossen": false
-  },
-  {
    "id": "f1e41486cfc0",
    "titel": "Drogen-Razzia in Bremen: Ermittler nehmen zwei Männer fest",
    "teaser": "Bei der Durchsuchung mehrerer Wohnungen in Obervieland stellten die Fahnder rund zwei Kilo Kokain, Cannabis und etwa 50 Gramm Ecstasy sicher. Zwei Tatverdächtige wurden vorläufig festgenommen.",
@@ -597,22 +1469,6 @@
    "treffer": [
     "Senat"
    ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "c77e19250f31",
-   "titel": "Was die Neue Strandlust bieten wird und wer die neuen Pächter sind",
-   "teaser": "Wie wird das Gastrokonzept der Neuen Strandlust sein – und wer setzt es um? Jetzt gibt es Antworten. Zu Besuch in einem Hotelrestaurant, das die ausgewählten Pächter seit Jahren führen. Und das Blaupause ist.",
-   "datum": "2026-12-02T16:45:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-vegesack/bremen-vegesack-was-besucher-der-neuen-strandlust-erwartet-doc88p4j752qp514hyrxj1f",
-   "erfasst": "2026-12-03T04:25:58.424Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
    "ausgeschlossen": false
   },
   {
@@ -6441,79 +7297,6 @@
    "treffer": [
     "Klimaschutz",
     "Bremerhaven"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "d78913f61ca3",
-   "titel": "Mietwucher-App freigeschaltet: Eine andere Miete ist möglich",
-   "teaser": "Zu hohe Nebenkosten, Schimmel und Ratten: Ein 32-jähriger Bremer nimmt nicht hin, wie Vermieter die Wohnungsnot ausnutzen. Und klagt. mehr...",
-   "datum": "2026-11-03T15:46:00.000Z",
-   "quelle": "taz Bremen",
-   "quelleId": "taz-bremen",
-   "link": "https://taz.de/Mietwucher-App-freigeschaltet/!6226723/",
-   "erfasst": "2026-11-27T23:08:37.683Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "ac0b0bbb0c37",
-   "titel": "Grüne nominieren Maimuna Sallah als bremische Vertreterin in der Bundesversammlung",
-   "teaser": "Die Bürgerschaftsfraktion der Grünen nominiert Maimuna Sallah als bremische Vertreterin in der Bundesversammlung zur Wahl der nächsten Bundespräsident*in. Maimuna Sallah ist Germanistin und transnationale Literaturwissenschaftlerin. Im Jahr 2020 startete sie […]",
-   "datum": "2026-11-03T10:24:42.000Z",
-   "quelle": "Grüne Landesverband Bremen",
-   "quelleId": "gruene-lv",
-   "link": "https://gruene-bremen.de/2026/11/03/gruene-nominieren-maimuna-sallah-als-bremische-vertreterin-in-der-bundesversammlung/",
-   "erfasst": "2026-11-27T23:08:39.523Z",
-   "themenfeld": "politik",
-   "score": 82,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft · Grünen-Bezug",
-   "treffer": [
-    "Bürgerschaft",
-    "Grüne"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "056bac012797",
-   "titel": "Seit 2006 gibt das Bremer Informationsfreiheitsgesetz allen Bürger:innen das Recht, staatliche Informationen einzusehen.",
-   "teaser": "Seit 2006 gibt das Bremer Informationsfreiheitsgesetz allen Bürger:innen das Recht, staatliche Informationen einzusehen. Nun feiern die Bremische Bürgerschaft und der Landesbeauftragte für Datenschutz und Informationsfreiheit Dr. Timo Utermark, das 20-jährige Bestehen des Bremer Informationsfreiheitsgesetzes. Kommt …",
-   "datum": "2026-11-03T10:00:24.000Z",
-   "quelle": "Bremische Bürgerschaft",
-   "quelleId": "buergerschaft",
-   "link": "https://social.bund.de/@HBBuergerschaft/117551924817766729",
-   "erfasst": "2026-11-27T23:08:38.706Z",
-   "themenfeld": "politik",
-   "score": 44,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft · Grünen-Quelle",
-   "treffer": [
-    "Bürgerschaft"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "f34d84c47f4d",
-   "titel": "Grüne nominieren Maimuna Sallah als bremische Vertreterin in der Bundesversammlung",
-   "teaser": "Weil auch Kinder und Jugendliche in der Politik mehr Stimmen und Vertreter*innen brauchen",
-   "datum": "2026-11-03T10:00:00.000Z",
-   "quelle": "Grüne Bürgerschaftsfraktion",
-   "quelleId": "gruene-fraktion",
-   "link": "https://gruene-fraktion-bremen.de/presse/pressemitteilungen/gruene-nominieren-maimuna-sallah-als-bremische-vertreterin-in-der-bundesversammlung",
-   "erfasst": "2026-11-27T23:08:40.669Z",
-   "themenfeld": "bildung",
-   "score": 84,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder, Jugendliche · Grünen-Bezug",
-   "treffer": [
-    "Kinder",
-    "Jugendliche",
-    "Grüne"
    ],
    "ausgeschlossen": false
   }
