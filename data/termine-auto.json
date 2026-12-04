@@ -1,22 +1,14 @@
 {
- "stand": "2026-12-04T05:38:29.626Z",
+ "stand": "2026-12-04T22:49:15.157Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 80
+   "anzahl": 79
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/jahresausklang-bremerhaven/",
-   "ort": "Grünes Büro Bremerhaven",
-   "titel": "Jahresausklang Bremerhaven",
-   "start": "2026-12-04T16:00:00",
-   "ende": "2026-12-04T18:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-10/",
    "ort": "Siehe Tagesordnung im Grünen Netz",
