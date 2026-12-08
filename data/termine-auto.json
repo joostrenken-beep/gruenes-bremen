@@ -1,38 +1,14 @@
 {
- "stand": "2026-12-07T16:27:39.057Z",
+ "stand": "2026-12-08T16:02:24.527Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 79
+   "anzahl": 86
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-10/",
-   "ort": "Siehe Tagesordnung im Grünen Netz",
-   "titel": "Landesvorstandssitzung",
-   "start": "2026-12-07T18:00:00",
-   "ende": "2026-12-07T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/lag-klima-energie-8/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Klima & Energie",
-   "start": "2026-12-07T19:00:00",
-   "ende": "2026-12-07T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-groepelingen-5/",
-   "ort": "Treff am Liegnitzplatz (Liegnitzstraße 43, 28237 Bremen)",
-   "titel": "Stadtteilgruppe Gröpelingen",
-   "start": "2026-12-07T19:30:00",
-   "ende": "2026-12-07T20:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/stadtteilgruppe-hemelingen-6/",
    "ort": "Bürgerhaus Hemelingen, Godehardstr. 4, im Raum Hastedt im Erdgeschoss",
@@ -250,14 +226,6 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/lag-klima-energie-2/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Klima & Energie",
-   "start": "2027-01-04T19:00:00",
-   "ende": "2027-01-04T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-8/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "Grüne Jugend",
@@ -282,11 +250,27 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie-7/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
+   "start": "2027-01-11T19:00:00",
+   "ende": "2027-01-11T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/stadtteilgruppe-hemelingen-2/",
    "ort": "Bürgerhaus Hemelingen, Godehardstr. 4, im Raum Hastedt im Erdgeschoss",
    "titel": "Stadtteilgruppe Hemelingen",
    "start": "2027-01-12T19:00:00",
    "ende": "2027-01-12T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/gruene-sprechstunde-mitte-oestliche-vorstadt/",
+   "ort": "Grünes Büro ÖV, Hamburger Str. 39",
+   "titel": "Grüne Sprechstunde Mitte/Östliche Vorstadt",
+   "start": "2027-01-13T17:30:00",
+   "ende": "2027-01-13T19:30:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -450,6 +434,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/gruene-sprechstunde-mitte-oestliche-vorstadt-2/",
+   "ort": "Grünes Büro ÖV, Hamburger Str. 39",
+   "titel": "Grüne Sprechstunde Mitte/Östliche Vorstadt",
+   "start": "2027-01-28T17:30:00",
+   "ende": "2027-01-28T19:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-11/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "Grüne Jugend",
@@ -463,6 +455,14 @@
    "titel": "Landesvorstandssitzung",
    "start": "2027-02-01T18:00:00",
    "ende": "2027-02-01T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
+   "start": "2027-02-01T19:00:00",
+   "ende": "2027-02-01T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -495,6 +495,14 @@
    "titel": "Landesvorstandssitzung",
    "start": "2027-02-08T18:00:00",
    "ende": "2027-02-08T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/gruene-sprechstunde-mitte-oestliche-vorstadt-3/",
+   "ort": "Grünes Büro ÖV, Hamburger Str. 39",
+   "titel": "Grüne Sprechstunde Mitte/Östliche Vorstadt",
+   "start": "2027-02-10T17:30:00",
+   "ende": "2027-02-10T19:30:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -562,6 +570,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-9/",
+   "ort": "Siehe Tagesordnung im Grünen Netz",
+   "titel": "Landesvorstandssitzung",
+   "start": "2027-02-22T18:00:00",
+   "ende": "2027-02-22T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/klonschnack-links-der-weser/",
    "ort": "Kukoon",
    "titel": "Klönschnack Links der Weser",
@@ -570,11 +586,27 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/gruene-sprechstunde-mitte-oestliche-vorstadt-4/",
+   "ort": "Grünes Büro ÖV, Hamburger Str. 39",
+   "titel": "Grüne Sprechstunde Mitte/Östliche Vorstadt",
+   "start": "2027-02-25T17:30:00",
+   "ende": "2027-02-25T19:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-6/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "Grüne Jugend",
    "start": "2027-02-25T18:30:00",
    "ende": "2027-02-25T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie-3/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
+   "start": "2027-03-01T19:00:00",
+   "ende": "2027-03-01T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -602,6 +634,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie-4/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
+   "start": "2027-04-05T19:00:00",
+   "ende": "2027-04-05T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/lag-gesundheit-3/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "LAG Gesundheit",
@@ -626,6 +666,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie-5/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
+   "start": "2027-05-03T19:00:00",
+   "ende": "2027-05-03T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/lag-gesundheit-4/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "LAG Gesundheit",
@@ -639,6 +687,14 @@
    "titel": "LAG Gesundheit",
    "start": "2027-06-01T19:00:00",
    "ende": "2027-06-01T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie-6/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
+   "start": "2027-06-07T19:00:00",
+   "ende": "2027-06-07T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   }
  ]
