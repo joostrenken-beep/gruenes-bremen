@@ -1,22 +1,14 @@
 {
- "stand": "2026-12-09T18:33:06.795Z",
+ "stand": "2026-12-10T20:22:58.459Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 82
+   "anzahl": 83
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/kreismitgliederversammlung-bremen-nord/",
-   "ort": "Kito Vegesack, Alte Hafenstraße 30, 28759 Bremen",
-   "titel": "Kreismitgliederversammlung Bremen-Nord",
-   "start": "2026-12-09T19:00:00",
-   "ende": "2026-12-09T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-4/",
    "ort": "Grüne Landesgeschäftsstelle",
@@ -199,6 +191,14 @@
    "titel": "Grüne Jugend",
    "start": "2027-01-07T18:30:00",
    "ende": "2027-01-07T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/neujahrsempfang-kreisverband-nordost/",
+   "ort": "Restaurant Emma am See im Bürgerpark",
+   "titel": "Neujahrsempfang Kreisverband Nordost",
+   "start": "2027-01-10T11:00:00",
+   "ende": "2027-01-10T14:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -503,6 +503,14 @@
    "titel": "Bürger*innen-Sprechstunde mit Henrike Müller",
    "start": "2027-02-15T18:30:00",
    "ende": "2027-02-15T19:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/lag-tierpolitik-2/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Tierpolitik",
+   "start": "2027-02-16T18:00:00",
+   "ende": "2027-02-16T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
