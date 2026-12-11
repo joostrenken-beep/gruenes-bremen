@@ -1,46 +1,14 @@
 {
- "stand": "2026-12-10T20:22:58.459Z",
+ "stand": "2026-12-11T21:31:51.887Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 83
+   "anzahl": 80
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/gruene-jugend-4/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "Grüne Jugend",
-   "start": "2026-12-10T18:30:00",
-   "ende": "2026-12-10T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/lag-bildung-2/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Bildung",
-   "start": "2026-12-10T19:00:00",
-   "ende": "2026-12-10T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-findorff-18/",
-   "ort": "fif-café, Herbststraße 83",
-   "titel": "Stadtteilgruppe Findorff",
-   "start": "2026-12-10T19:00:00",
-   "ende": "2026-12-10T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/weihnachtsfeier-kreiserband-links-der-weser/",
-   "ort": "Klub-Dialog, Am Deich 66, 28199 Bremen",
-   "titel": "Weihnachtsfeier Kreiserband Links der Weser",
-   "start": "2026-12-11T18:00:00",
-   "ende": "2026-12-11T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/plauderstand-links-der-weser/",
    "ort": "Westerstr. vor dem Rewe",
@@ -66,11 +34,11 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-11/",
+   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-10/",
    "ort": "Siehe Tagesordnung im Grünen Netz",
    "titel": "Landesvorstandssitzung",
-   "start": "2026-12-14T18:00:00",
-   "ende": "2026-12-14T20:00:00",
+   "start": "2026-12-14T18:30:00",
+   "ende": "2026-12-14T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -162,27 +130,11 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-2/",
-   "ort": "Siehe Tagesordnung im Grünen Netz",
-   "titel": "Landesvorstandssitzung",
-   "start": "2026-12-21T18:00:00",
-   "ende": "2026-12-21T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
    "link": "https://gruene-bremen.de/termine/stadtteilgruppe-burglesum-5/",
    "ort": "Sitzungssaal des Ortsamts Burglesum",
    "titel": "Stadtteilgruppe Burglesum",
    "start": "2026-12-21T19:30:00",
    "ende": "2026-12-21T21:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-4/",
-   "ort": "Siehe Tagesordnung im Grünen Netz",
-   "titel": "Landesvorstandssitzung",
-   "start": "2027-01-04T18:00:00",
-   "ende": "2027-01-04T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -578,6 +530,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-12/",
+   "ort": "Siehe Tagesordnung im Grünen Netz",
+   "titel": "Landesvorstandssitzung",
+   "start": "2027-03-01T18:00:00",
+   "ende": "2027-03-01T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/lag-klima-energie-3/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "LAG Klima & Energie",
@@ -591,6 +551,22 @@
    "titel": "LAG Gesundheit",
    "start": "2027-03-02T19:00:00",
    "ende": "2027-03-02T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/gruene-jugend-3/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "Grüne Jugend",
+   "start": "2027-03-04T18:30:00",
+   "ende": "2027-03-04T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-13/",
+   "ort": "Siehe Tagesordnung im Grünen Netz",
+   "titel": "Landesvorstandssitzung",
+   "start": "2027-03-08T18:00:00",
+   "ende": "2027-03-08T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
