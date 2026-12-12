@@ -1,22 +1,14 @@
 {
- "stand": "2026-12-11T21:31:51.887Z",
+ "stand": "2026-12-12T20:15:19.458Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 80
+   "anzahl": 79
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/plauderstand-links-der-weser/",
-   "ort": "Westerstr. vor dem Rewe",
-   "titel": "Plauderstand Links der Weser",
-   "start": "2026-12-12T11:00:00",
-   "ende": "2026-12-12T13:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/kreisvorstandssitzung-west-3/",
    "ort": "Ort auf Anfrage",
