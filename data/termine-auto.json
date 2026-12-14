@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-13T19:35:58.837Z",
+ "stand": "2026-12-14T21:45:48.373Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 79
+   "anzahl": 80
   }
  ],
  "termine": [
@@ -23,14 +23,6 @@
    "titel": "Einladung zur Fraktionssitzung am 14. Dezember 2026",
    "start": "2026-12-14T16:30:00",
    "ende": "2026-12-14T18:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-10/",
-   "ort": "Siehe Tagesordnung im Grünen Netz",
-   "titel": "Landesvorstandssitzung",
-   "start": "2026-12-14T18:30:00",
-   "ende": "2026-12-14T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -287,6 +279,14 @@
    "titel": "Stammtisch Horn-Lehe",
    "start": "2027-01-20T19:00:00",
    "ende": "2027-01-20T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/einladung-zum-neujahrsempfang-mit-steffi-lemke-gruene-antworten-fuer-unsere-beiden-staedte/",
+   "ort": "Übersee-Museum Bremen, Bahnhofspl. 13, 28195 Bremen",
+   "titel": "Einladung zum Neujahrsempfang mit Steffi Lemke: Grüne Antworten für unsere beiden Städte",
+   "start": "2027-01-21T18:00:00",
+   "ende": "2027-01-21T22:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -567,6 +567,14 @@
    "titel": "LAG Umwelt",
    "start": "2027-03-10T18:30:00",
    "ende": "2027-03-10T20:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-2/",
+   "ort": "Siehe Tagesordnung im Grünen Netz",
+   "titel": "Landesvorstandssitzung",
+   "start": "2027-03-15T18:00:00",
+   "ende": "2027-03-15T20:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
