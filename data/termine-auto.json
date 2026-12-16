@@ -1,70 +1,14 @@
 {
- "stand": "2026-12-16T15:41:29.581Z",
+ "stand": "2026-12-16T22:48:35.931Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 77
+   "anzahl": 70
   }
  ],
  "termine": [
-  {
-   "link": "https://gruene-bremen.de/termine/gruene-waermesprechstunde-moev-2/",
-   "ort": "Grünes Büro MÖV, Hamburger Str. 39",
-   "titel": "Grüne Wärmesprechstunde MÖV",
-   "start": "2026-12-16T17:30:00",
-   "ende": "2026-12-16T19:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/gruenschnack-bremerhaven-3/",
-   "ort": "Grünes Büro Bremerhaven",
-   "titel": "Grünschnack Bremerhaven",
-   "start": "2026-12-16T18:00:00",
-   "ende": "2026-12-16T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-osterholz/",
-   "ort": "Gemeinschaftsraum des Wohnprojektes Casa Colorida, Pawel-Adamowicz-Straße 19, 28327 Bremen",
-   "titel": "Stadtteilgruppe Osterholz",
-   "start": "2026-12-16T18:00:00",
-   "ende": "2026-12-16T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/lag-wissenschaft-hochschulen/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Wissenschaft & Hochschulen",
-   "start": "2026-12-16T18:00:00",
-   "ende": "2026-12-16T20:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-walle-3/",
-   "ort": "jetzt hier, Konsul-Smidt-Straße 38, 28217 Bremen",
-   "titel": "Abgesagt Stadtteilgruppe Walle",
-   "start": "2026-12-16T19:00:00",
-   "ende": "2026-12-16T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-horn-lehe/",
-   "ort": "Andreasgemeinde in Horn-Lehe",
-   "titel": "Stadtteilgruppe Horn-Lehe",
-   "start": "2026-12-16T19:00:00",
-   "ende": "2026-12-16T21:00:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
-  {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-oberneuland-2/",
-   "ort": "Kutscherstube, Lür-Kropp-Hof, Rockwinkeler Landstr. 5",
-   "titel": "Stadtteilgruppe Oberneuland",
-   "start": "2026-12-16T19:30:00",
-   "ende": "2026-12-16T21:30:00",
-   "quelle": "Grüne Bremen – Termine"
-  },
   {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-5/",
    "ort": "Grüne Landesgeschäftsstelle",
