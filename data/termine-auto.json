@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-17T11:18:44.541Z",
+ "stand": "2026-12-17T20:04:54.144Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 70
+   "anzahl": 71
   }
  ],
  "termine": [
@@ -567,6 +567,14 @@
    "titel": "LAG Klima & Energie",
    "start": "2027-06-07T19:00:00",
    "ende": "2027-06-07T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/lag-kinder-jugend-familie/",
+   "ort": "online",
+   "titel": "LAG Kinder, Jugend & Familie",
+   "start": "2027-06-17T19:30:00",
+   "ende": "2027-06-17T21:30:00",
    "quelle": "Grüne Bremen – Termine"
   }
  ]
