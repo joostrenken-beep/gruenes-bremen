@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-19T10:22:35.172Z",
+ "stand": "2026-12-19T19:23:16.378Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 69
+   "anzahl": 75
   }
  ],
  "termine": [
@@ -250,6 +250,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/wahlkampf-a-z/",
+   "ort": "Landesgeschäftsstelle (hybride Teilnahme möglich), Altenwall 25, 28195 Bremen",
+   "titel": "Wahlkampf A-Z",
+   "start": "2027-01-28T18:00:00",
+   "ende": "2027-01-28T19:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-11/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "Grüne Jugend",
@@ -418,6 +426,14 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/wahlkampf-a-z-mitmachen-vor-ort/",
+   "ort": "Landesgeschäftsstelle (hybride Teilnahme möglich), Altenwall 25, 28195 Bremen",
+   "titel": "Wahlkampf A–Z: Mitmachen vor Ort",
+   "start": "2027-02-28T15:00:00",
+   "ende": "2027-02-28T17:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/landesvorstandssitzung-12/",
    "ort": "Siehe Tagesordnung im Grünen Netz",
    "titel": "Landesvorstandssitzung",
@@ -442,11 +458,27 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
+   "link": "https://gruene-bremen.de/termine/wahlkampfcamp-bremerhaven/",
+   "ort": "tba.",
+   "titel": "Wahlkampfcamp Bremerhaven",
+   "start": "2027-03-03T10:00:00",
+   "ende": "2027-03-03T14:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
    "link": "https://gruene-bremen.de/termine/gruene-jugend-3/",
    "ort": "Grüne Landesgeschäftsstelle",
    "titel": "Grüne Jugend",
    "start": "2027-03-04T18:30:00",
    "ende": "2027-03-04T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/workshop-haltung-zeigen-handlungsfaehig-bleiben-umgang-mit-antidemokratischen-aeusserungen-und-haltungen/",
+   "ort": "tba.",
+   "titel": "Workshop: Haltung zeigen, handlungsfähig bleiben – Umgang mit antidemokratischen Äußerungen und Haltungen",
+   "start": "2027-03-06T10:00:00",
+   "ende": "2027-03-06T14:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -471,6 +503,14 @@
    "titel": "Grüne Jugend",
    "start": "2027-03-11T18:30:00",
    "ende": "2027-03-11T20:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/wahlkampfcamp-bremen/",
+   "ort": "tba.",
+   "titel": "Wahlkampfcamp Bremen",
+   "start": "2027-03-13T10:00:00",
+   "ende": "2027-03-13T14:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
@@ -503,6 +543,14 @@
    "titel": "LAG Gesundheit",
    "start": "2027-04-06T19:00:00",
    "ende": "2027-04-06T21:00:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/lmv-in-bremerhaven-mit-anschliessendem-wahlkampfempfang/",
+   "ort": "tba.",
+   "titel": "Landesmitgliederversammlung in Bremerhaven mit anschließendem Wahlkampfempfang",
+   "start": "2027-04-11T10:00:00",
+   "ende": "2027-04-11T18:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
