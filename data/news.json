@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-24T11:59:27.661Z",
+ "stand": "2026-12-24T20:55:05.970Z",
  "quellen": [
   {
    "id": "bub",
    "name": "buten un binnen",
    "ok": true,
-   "anzahl": 22
+   "anzahl": 10
   },
   {
    "id": "wk-bremen",
@@ -51,6 +51,142 @@
   }
  ],
  "meldungen": [
+  {
+   "id": "de9906a138f6",
+   "titel": "Tafeln versorgen mehr von Armut Betroffene",
+   "teaser": "Rund 200.000 Menschen versorgen die Tafeln in Niedersachsen und Bremen mit Lebensmitteln und weiteren Artikeln. Zu Weihnachten gibt es Sonderaktionen.",
+   "datum": "2026-12-24T17:58:15.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/tafeln-armut-niedersachsen-bremen-102.html",
+   "erfasst": "2026-12-24T20:54:59.617Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "ef0ee61ecf71",
+   "titel": "Tafeln versorgen mehr von Armut Betroffene",
+   "teaser": "Rund 200.000 Menschen versorgen die Tafeln in Niedersachsen und Bremen mit Lebensmitteln und weiteren Artikeln. Zu Weihnachten gibt es Sonderaktionen.",
+   "datum": "2026-12-24T17:40:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/tafeln-armut-niedersachsen-bremen-100.html",
+   "erfasst": "2026-12-24T20:54:59.621Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "2f93e9bdf016",
+   "titel": "Wann läuft Loriots \"Weihnachten bei Hoppenstedts\" im Fernsehen?",
+   "teaser": "Die TV-Produktion von Radio Bremen ist in vielen Familien fester Bestandteil des Weihnachtsfests. Wir erklären, wann Sie den Klassiker im Fernsehen sehen können.",
+   "datum": "2026-12-24T17:18:54.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/bremen-loriot-hoppenstedt-weihnachten-102.html",
+   "erfasst": "2026-12-24T20:54:59.622Z",
+   "themenfeld": "bildung",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familien · ohne Politikbezug",
+   "treffer": [
+    "Familien"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "a35aff663ab6",
+   "titel": "Wann läuft Loriots \"Weihnachten bei Hoppenstedts\" im Fernsehen?",
+   "teaser": "Die TV-Produktion von Radio Bremen gehört in vielen Familien fest zum Weihnachtsfest dazu. Hier erfahren Sie, wann der Loriot-Klassiker im Fernsehen gezeigt wird.",
+   "datum": "2026-12-24T17:18:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-loriot-hoppenstedt-weihnachten-100.html",
+   "erfasst": "2026-12-24T20:54:59.622Z",
+   "themenfeld": "bildung",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familien · ohne Politikbezug",
+   "treffer": [
+    "Familien"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "b6d819d2d6df",
+   "titel": "Bürgerschaftspräsidentin Grotheer: Demokratie braucht Engagement",
+   "teaser": "Antje Grotheer betont in ihrer Ansprache die Wichtigkeit der Wahlbeteiligung. Sie dankt denjenigen, die an den Feiertagen arbeiten. Mitmenschlichkeit und Engagement seien entscheidend für die Demokratie.",
+   "datum": "2026-12-24T17:00:03.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/bremer-buergerschaftspraesidentin-grotheer-demokratie-braucht-engagement-doc890g6iqegnq1ggi0lc1w",
+   "erfasst": "2026-12-24T11:59:23.631Z",
+   "themenfeld": "politik",
+   "score": 47,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft",
+   "treffer": [
+    "Bürgerschaft"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "56263a3e9082",
+   "titel": "Stressfreie Feiertage in Bremen: So entkommen Sie dem Weihnachtsstreit",
+   "teaser": "Weihnachten mit der Familie kann stressig werden. Die Psychologin Annabelle Quathamer erklärt, wie Sie Streit vermeiden und friedlich durch die Feiertage kommen.",
+   "datum": "2026-12-24T14:56:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/streit-stress-weihnachten-bremen-tipps-100.html",
+   "erfasst": "2026-12-24T11:59:22.750Z",
+   "themenfeld": "bildung",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familie · ohne Politikbezug",
+   "treffer": [
+    "Familie"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "18c4c0bc26c6",
+   "titel": "Supermond über Bremen: Seltener Vollmond erhellt den Heiligabend",
+   "teaser": "Der Vollmond an Heiligabend ist der Erde so nah und daher so groß wie keiner zuvor in diesem Jahr. Der Leiter des Olbers-Planetariums erklärt, was es mit dem Supermond auf sich hat.",
+   "datum": "2026-12-24T13:41:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-supermond-himmel-vollmond-100.html",
+   "erfasst": "2026-12-24T20:54:59.622Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "b29276dbbc17",
+   "titel": "Dom-Messe unter Sternen: Weihnachten 1945 im kriegszerstörten Bremen",
+   "teaser": "Das Fest war das erste nach Kriegsende. Die Stadt lag in Trümmern, die Menschen plagte die Not – und im beschädigten Dom begingen die Bremer einen unvergesslichen Gottesdienst.",
+   "datum": "2026-12-24T13:36:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-weihnachten-krieg-heiligabend-100.html",
+   "erfasst": "2026-12-24T20:54:59.623Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
   {
    "id": "d8f546e42b99",
    "titel": "Feuer im Stahlwerk – ein Mitarbeiter leicht verletzt",
@@ -140,24 +276,6 @@
    "ausgeschlossen": false
   },
   {
-   "id": "56263a3e9082",
-   "titel": "Stressfreie Feiertage in Bremen: So entkommen Sie dem Weihnachtsstreit",
-   "teaser": "Weihnachten mit der Familie kann stressig werden. Die Psychologin Annabelle Quathamer erklärt, wie Sie Streit vermeiden und friedlich durch die Feiertage kommen.",
-   "datum": "2026-12-24T06:32:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/streit-stress-weihnachten-bremen-tipps-100.html",
-   "erfasst": "2026-12-24T11:59:22.750Z",
-   "themenfeld": "bildung",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familie · ohne Politikbezug",
-   "treffer": [
-    "Familie"
-   ],
-   "ausgeschlossen": false
-  },
-  {
    "id": "3aa05792d4e1",
    "titel": "Heiligabend in Bremen wird grau, nass und stürmisch",
    "teaser": "Statt Schneeflocken bringt das Weihnachtswetter in Bremen Regen und teils böigen Wind. Der Deutsche Wetterdienst sagt milde Temperaturen voraus. Weiße Weihnachten sind nicht in Sicht.",
@@ -189,24 +307,6 @@
    "treffer": [
     "Familie",
     "Kinder"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "b6d819d2d6df",
-   "titel": "Bürgerschaftspräsidentin Grotheer: Demokratie braucht Engagement",
-   "teaser": "Antje Grotheer betont in ihrer Ansprache die Wichtigkeit der Wahlbeteiligung. Sie dankt denjenigen, die an den Feiertagen arbeiten. Mitmenschlichkeit und Engagement seien entscheidend für die Demokratie.",
-   "datum": "2026-12-24T05:00:00.000Z",
-   "quelle": "Weser-Kurier Politik",
-   "quelleId": "wk-politik",
-   "link": "https://www.weser-kurier.de/bremen/politik/bremer-buergerschaftspraesidentin-grotheer-demokratie-braucht-engagement-doc890g6iqegnq1ggi0lc1w",
-   "erfasst": "2026-12-24T11:59:23.631Z",
-   "themenfeld": "politik",
-   "score": 47,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft",
-   "treffer": [
-    "Bürgerschaft"
    ],
    "ausgeschlossen": false
   },
@@ -13682,118 +13782,6 @@
    "treffer": [
     "Bürgerschaft",
     "Grüne"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "a0874c4c4caa",
-   "titel": "\"Das ist völliger Quatsch\": Zukunft von Galeria in Bremen ungewiss",
-   "teaser": "Die Kaufhauskette Galeria ist erneut in Schieflage geraten. Einem Bericht zufolge sind die Standorte in Bremen und Oldenburg von einer Schließung bedroht. Was der Bremer Geschäftsführer Roman Bittner dazu sagt.",
-   "datum": "2026-12-09T18:13:07.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/bremen/wirtschaft/bericht-ueber-schliessungsliste-zukunft-von-galeria-in-bremen-ungewiss-doc88toerp9drl15mm8kawk",
-   "erfasst": "2026-12-09T18:33:00.108Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "84ef8077e138",
-   "titel": "Achtung Pendler: Strecke Bremen-Bremerhaven wird doch früher saniert",
-   "teaser": "Die Bahn kündigt erste Störungen zwischen Bremen und Bremerhaven ab Februar an. Ab September wird drei Monate intensiv gebaut, weitere Arbeiten sollen folgen.",
-   "datum": "2026-12-09T17:20:28.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/sanierung-bahnstrecke-bremen-bremerhaven-102.html",
-   "erfasst": "2026-12-09T18:32:59.503Z",
-   "themenfeld": "politik",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
-   "treffer": [
-    "Bremerhaven"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "2de316f95bd4",
-   "titel": "Nach AfD-Erfolg: Abgeordnete streiten über den richtigen Umgang",
-   "teaser": "Die Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt löst in Bremen Kontroversen aus. SPD, Grüne und Linke fordern ein Verbot der AfD. Die Opposition mahnt zur Anerkennung des Wählerwillens.",
-   "datum": "2026-12-09T17:13:46.000Z",
-   "quelle": "Weser-Kurier Politik",
-   "quelleId": "wk-politik",
-   "link": "https://www.weser-kurier.de/bremen/politik/nach-afd-erfolg-bremer-abgeordnete-streiten-ueber-den-richtigen-umgang-doc88tsowyzq7p1ms0ozf3m",
-   "erfasst": "2026-12-09T18:33:00.210Z",
-   "themenfeld": "politik",
-   "score": 70,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: AfD, Opposition, SPD, Linke · Grünen-Bezug",
-   "treffer": [
-    "AfD",
-    "Opposition",
-    "SPD",
-    "Linke",
-    "Grüne"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "8028c2faf080",
-   "titel": "Bundesrat kann endlich ein AfD-Verbotsverfahren prüfen ­ ­",
-   "teaser": "Emanuel Herold, Fraktionsvorsitzender der Grünen in der Bremischen Bürgerschaft, zur Einleitung eines Prüfverfahrens durch den Bundesrat zu einem AfD-Verbot: „Die Verständigung von zehn Bundesländern über die Einrichtung einer Bund-Länder-Arbeitsgruppe ist […] Der Beitrag Bundesrat kann endlich ein …",
-   "datum": "2026-12-09T17:13:23.000Z",
-   "quelle": "Grüne Landesverband Bremen",
-   "quelleId": "gruene-lv",
-   "link": "https://gruene-bremen.de/2026/12/09/27314/",
-   "erfasst": "2026-12-09T18:33:04.946Z",
-   "themenfeld": "politik",
-   "score": 87,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft, AfD · Grünen-Bezug: Emanuel Herold",
-   "treffer": [
-    "Bürgerschaft",
-    "AfD",
-    "Grüne",
-    "Emanuel Herold"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "b51575c4e4aa",
-   "titel": "Unfall nahe Domsheide blockiert zeitweise Bremer Straßenbahnlinien",
-   "teaser": "Genau zum Feierabendverkehr sorgte ein Verkehrsunfall in der Bremer Innenstadt am Mittwoch für Einschränkungen im Straßenbahnverkehr. Betroffen waren die Linien 4, 6 und 8. Fahrgäste brauchten zeitweise Geduld.",
-   "datum": "2026-12-09T17:12:36.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/bremen/zum-feierabend-unfall-an-domsheide-blockiert-strassenbahnen-in-bremen-doc88ttvzugn60yp555lb",
-   "erfasst": "2026-12-09T18:33:00.109Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Ausschlusswort: Verkehrsunfall",
-   "treffer": [],
-   "ausgeschlossen": true
-  },
-  {
-   "id": "a303134b176e",
-   "titel": "AfD-Sieg in Sachsen-Anhalt: \"Am Ende wollen die Mord und Totschlag\"",
-   "teaser": "Die AfD stellt erstmals einen Ministerpräsidenten. Am Tag nach der Wahl Ulrich Siegmunds analysieren wir in unserem jungen Politikformat \"Raus aus der Bubble\". Gökhan Brandt (FDP) wird besonders deutlich.",
-   "datum": "2026-12-09T17:00:00.000Z",
-   "quelle": "Weser-Kurier Politik",
-   "quelleId": "wk-politik",
-   "link": "https://www.weser-kurier.de/bremen/politik/so-analysieren-zwei-bremer-politiker-den-afd-sieg-in-sachsen-anhalt-doc88tpseok2jkf2jbxbc8",
-   "erfasst": "2026-12-09T18:33:00.211Z",
-   "themenfeld": "politik",
-   "score": 30,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Landespolitik · Treffer: AfD, FDP",
-   "treffer": [
-    "AfD",
-    "FDP"
    ],
    "ausgeschlossen": false
   }
