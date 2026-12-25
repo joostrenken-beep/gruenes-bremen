@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-25T11:51:23.830Z",
+ "stand": "2026-12-25T20:57:42.270Z",
  "quellen": [
   {
    "id": "bub",
    "name": "buten un binnen",
    "ok": true,
-   "anzahl": 13
+   "anzahl": 10
   },
   {
    "id": "wk-bremen",
@@ -29,7 +29,7 @@
    "id": "taz-bremen",
    "name": "taz Bremen",
    "ok": true,
-   "anzahl": 48
+   "anzahl": 47
   },
   {
    "id": "buergerschaft",
@@ -51,6 +51,196 @@
   }
  ],
  "meldungen": [
+  {
+   "id": "066a7a0bce6f",
+   "titel": "Ein Geschenk, das nichts kostet: Die Bremer Domglocken",
+   "teaser": "Zwischen Weihnachtstrubel und Alltag kann ein Moment des Innehaltens guttun. Der Klang der Bremer Domglocken ist ein besonderes Geschenk, meint unsere Gastautorin Lyudmila Chakarova.",
+   "datum": "2026-12-25T19:44:33.000Z",
+   "quelle": "Weser-Kurier",
+   "quelleId": "wk-bremen",
+   "link": "https://www.weser-kurier.de/bremen/ein-geschenk-das-nichts-kostet-die-bremer-domglocken-doc89129p863mctbp6fi1c",
+   "erfasst": "2026-12-24T11:59:23.454Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "42ee13085dfa",
+   "titel": "Wo auf Niedersachsens Autobahnen 2027 größere Baustellen anstehen",
+   "teaser": "Auf Autobahnen im Bremer Umland und darüber hinaus müssen Verkehrsteilnehmer im neuen Jahr hier und da mit Behinderungen rechnen. Es gibt aber auch gute Nachrichten.",
+   "datum": "2026-12-25T18:53:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/niedersachsen-autobahnen-baustellen-ausblick-100.html",
+   "erfasst": "2026-12-25T20:57:36.987Z",
+   "themenfeld": "umwelt",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Verkehr · ohne Politikbezug",
+   "treffer": [
+    "Verkehr"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "9e75261264ee",
+   "titel": "Bäume in Gefahr: Trampelpfad in Bremer Neustadtswallanlagen soll weg",
+   "teaser": "Im Bremer Justitiapark in den Neustadtswallanlagen gefährdet ein Trampelpfad Bäume und die historische Anlage. Die Stadt will ihn entfernen. Doch wie will sie die Menschen auf die offiziellen Wege umlenken?",
+   "datum": "2026-12-25T18:43:43.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-neustadt/beliebte-abkuerzung-trampelpfad-im-bremer-justitiapark-wird-entfernt-doc890enz7s59ymjn4t8tl",
+   "erfasst": "2026-12-24T11:59:23.811Z",
+   "themenfeld": "umwelt",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Bäume · ohne Politikbezug",
+   "treffer": [
+    "Bäume"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "8416d74b56f1",
+   "titel": "Bremer Hirnforscherin: Wann sind Geschenke mehr Pflicht als Freude?",
+   "teaser": "Schenken an Weihnachten soll Freude bereiten. Doch Erwartungen, Zeitdruck und hohe Kosten können belasten. Warum das so ist, erklärt eine Hirnforscherin.",
+   "datum": "2026-12-25T17:24:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-weihnachten-geschenke-brauch-ursprung-100.html",
+   "erfasst": "2026-12-25T20:57:36.994Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "a81182273060",
+   "titel": "Schwerkranke 13-jährige Bremerin benötigt ein neues Bett",
+   "teaser": "Im Alltag von Familie Berisha dreht sich alles um die schwerkranke Lira. Weil ihre Betreuung und die Versorgung der anderen drei Kinder anstrengend und teuer sind, bittet die Mutter um Weihnachtshilfe.",
+   "datum": "2026-12-25T16:34:16.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-osterholz/schwerkranke-13-jaehrige-bremerin-braucht-ein-neues-bett-doc88v8pfwc6tw15ypngolu",
+   "erfasst": "2026-12-24T11:59:23.811Z",
+   "themenfeld": "bildung",
+   "score": 35,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder, Familie · ohne Politikbezug",
+   "treffer": [
+    "Kinder",
+    "Familie"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "95bcedf8c200",
+   "titel": "\"Man ist nie in Sicherheit\": Womit obdachlose Bremerinnen kämpfen",
+   "teaser": "Nach einer Erkrankung verliert Imke ihre Arbeit und ihr Zuhause. Seit über drei Jahren ist sie wohnungslos – und als Frau besonderen Gefahren ausgesetzt.",
+   "datum": "2026-12-25T15:45:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-frauen-obdachlos-wohnungslos-strasse-100.html",
+   "erfasst": "2026-12-25T20:57:36.994Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "94492900000a",
+   "titel": "Weihnachten ohne Mama und Papa: So feiert das SOS-Kinderdorf Worpswede",
+   "teaser": "Nicht jedes Kind kann Weihnachten bei der Familie feiern. Die sechsjährige Marlene lebt in einer Wohngruppe im SOS-Kinderdorf Worpswede. Die Betreuer zeigen, wie trotz Hürden ein schönes Fest entsteht.",
+   "datum": "2026-12-25T14:36:03.000Z",
+   "quelle": "Weser-Kurier",
+   "quelleId": "wk-bremen",
+   "link": "https://www.weser-kurier.de/landkreis-osterholz/gemeinde-worpswede/worpswede-wie-das-sos-kinderdorf-weihnachten-in-der-wohngruppe-feiert-doc88xa2bxppue2d6nxfdr",
+   "erfasst": "2026-12-24T11:59:23.453Z",
+   "themenfeld": "bildung",
+   "score": 41,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder, Familie · ohne Politikbezug",
+   "treffer": [
+    "Kinder",
+    "Familie"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "a2c1c7401748",
+   "titel": "Unbekannte schlagen bei Raubüberfall in Oyten auf Jugendlichen ein",
+   "teaser": "Laut Polizei attackierten drei Täter den 17-Jährigen und forderten seine Bankkarte. Sie besprühten das Opfer mit Pfefferspray und traten ihm in den Bauch und gegen den Kopf.",
+   "datum": "2026-12-25T14:19:53.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/oyten-angriff-pfefferspray-polizei-102.html",
+   "erfasst": "2026-12-25T20:57:36.996Z",
+   "themenfeld": "bildung",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Jugendliche · ohne Politikbezug",
+   "treffer": [
+    "Jugendliche"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "2651342f40f6",
+   "titel": "Unbekannte schlagen bei Raubüberfall in Oyten auf Jugendlichen ein",
+   "teaser": "Laut Polizei attackierten drei Täter den 17-Jährigen und forderten seine Bankkarte. Sie besprühten das Opfer mit Pfefferspray und traten ihm in den Bauch und gegen den Kopf.",
+   "datum": "2026-12-25T14:19:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/oyten-angriff-pfefferspray-polizei-100.html",
+   "erfasst": "2026-12-25T20:57:36.996Z",
+   "themenfeld": "bildung",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Jugendliche · ohne Politikbezug",
+   "treffer": [
+    "Jugendliche"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "fdfb5df99497",
+   "titel": "Bremer Telefonseelsorge: Warum an den Feiertagen mehr Anrufe eingehen",
+   "teaser": "Die Bremer Telefonseelsorge ist in der Weihnachtszeit besonders gefragt. Einsamkeit und familiäre Konflikte führen zu vermehrten Anrufen. Ehrenamtliche um Leiter Pastor Peter Brockmann bieten ein offenes Ohr.",
+   "datum": "2026-12-25T14:17:36.000Z",
+   "quelle": "Weser-Kurier",
+   "quelleId": "wk-bremen",
+   "link": "https://www.weser-kurier.de/bremen/bremer-telefonseelsorge-mehr-anrufe-in-der-weihnachtszeit-doc88us7xyiznbmv6joi36",
+   "erfasst": "2026-12-25T20:57:37.941Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "2942a3898946",
+   "titel": "Die Villa Wilkens blüht auf: Friseur und Pflege unter einem Dach",
+   "teaser": "Ein Friseursalon und die Paritätischen Pflegedienste befinden sich unter dem historischen Dach der Villa Wilkens in Hemelingen. Ein Gewinn für beide Seiten – und Ideen für die weitere Öffnung gibt es außerdem.",
+   "datum": "2026-12-25T13:44:41.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-hemelingen/friseur-und-pflege-unter-einem-dach-in-der-villa-wilkens-in-bremen-doc88xas2n6zq81g1zpzc6y",
+   "erfasst": "2026-12-24T11:59:23.811Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
   {
    "id": "6cf641c619c9",
    "titel": "Wann kaufen Bremer ihre Weihnachtsbäume?",
@@ -498,41 +688,6 @@
    "ausgeschlossen": false
   },
   {
-   "id": "94492900000a",
-   "titel": "Worpswede: Marlenes erster Heiligabend – ohne ihre Familie",
-   "teaser": "Nicht jedes Kind kann Weihnachten bei der Familie feiern. Die sechsjährige Marlene lebt in einer Wohngruppe im SOS-Kinderdorf Worpswede. Die Betreuer zeigen, wie trotz Hürden ein schönes Fest entsteht.",
-   "datum": "2026-12-24T05:00:00.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/landkreis-osterholz/gemeinde-worpswede/worpswede-wie-das-sos-kinderdorf-weihnachten-in-der-wohngruppe-feiert-doc88xa2bxppue2d6nxfdr",
-   "erfasst": "2026-12-24T11:59:23.453Z",
-   "themenfeld": "bildung",
-   "score": 41,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familie, Kinder · ohne Politikbezug",
-   "treffer": [
-    "Familie",
-    "Kinder"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "066a7a0bce6f",
-   "titel": "Ein Geschenk, das nichts kostet: Die Bremer Domglocken",
-   "teaser": "Zwischen Weihnachtstrubel und Alltag kann ein Moment des Innehaltens guttun. Der Klang der Bremer Domglocken ist ein besonderes Geschenk, meint unsere Gastautorin Lyudmila Chakarova.",
-   "datum": "2026-12-24T04:53:00.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/bremen/ein-geschenk-das-nichts-kostet-die-bremer-domglocken-doc89129p863mctbp6fi1c",
-   "erfasst": "2026-12-24T11:59:23.454Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
    "id": "060275ea89b6",
    "titel": "Horn-Lehe: Warum Dietmar Stadler (98) plant, in der Politik zu bleiben",
    "teaser": "Dietmar Stadler will es wissen. Warum sich der 98-Jährige nach der Ministerpräsidentenwahl in Sachsen-Anhalt entschieden hat, noch mal als Seniorenbeauftragter in Horn-Lehe zu kandidieren.",
@@ -540,22 +695,6 @@
    "quelle": "Weser-Kurier Stadtteile",
    "quelleId": "wk-stadtteile",
    "link": "https://www.weser-kurier.de/bremen/stadtteil-horn-lehe/horn-lehe-warum-dietmar-stadler-98-plant-in-der-politik-zu-bleiben-doc890cpb8e6lj4d0dtldg",
-   "erfasst": "2026-12-24T11:59:23.811Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "2942a3898946",
-   "titel": "Die Villa Wilkens blüht auf: Friseur und Pflege unter einem Dach",
-   "teaser": "Ein Friseursalon und die Paritätischen Pflegedienste befinden sich unter dem historischen Dach der Villa Wilkens in Hemelingen. Ein Gewinn für beide Seiten – und Ideen für die weitere Öffnung gibt es außerdem.",
-   "datum": "2026-12-24T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-hemelingen/friseur-und-pflege-unter-einem-dach-in-der-villa-wilkens-in-bremen-doc88xas2n6zq81g1zpzc6y",
    "erfasst": "2026-12-24T11:59:23.811Z",
    "themenfeld": "sonstiges",
    "score": 0,
@@ -654,24 +793,6 @@
    "ausgeschlossen": false
   },
   {
-   "id": "9e75261264ee",
-   "titel": "Bäume in Gefahr: Trampelpfad in Bremer Neustadtswallanlagen soll weg",
-   "teaser": "Im Bremer Justitiapark in den Neustadtswallanlagen gefährdet ein Trampelpfad Bäume und die historische Anlage. Die Stadt will ihn entfernen. Doch wie will sie die Menschen auf die offiziellen Wege umlenken?",
-   "datum": "2026-12-24T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-neustadt/beliebte-abkuerzung-trampelpfad-im-bremer-justitiapark-wird-entfernt-doc890enz7s59ymjn4t8tl",
-   "erfasst": "2026-12-24T11:59:23.811Z",
-   "themenfeld": "umwelt",
-   "score": 27,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Bäume · ohne Politikbezug",
-   "treffer": [
-    "Bäume"
-   ],
-   "ausgeschlossen": false
-  },
-  {
    "id": "8dbe45c5fe1f",
    "titel": "Barrierefreiheit: Hemelingen möchte Stolperfallen loswerden",
    "teaser": "Der Hemelinger Beirat macht Tempo, um gefährliche Stellen für Menschen mit Behinderungen zu entschärfen. Diese Ecken sind in Hemelingen besonders gefährlich.",
@@ -703,25 +824,6 @@
    "label": "Niedrig",
    "begruendung": "Themenfeld Bildung & Familie · Treffer: Familie · ohne Politikbezug",
    "treffer": [
-    "Familie"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "a81182273060",
-   "titel": "Schwerkranke 13-jährige Bremerin benötigt ein neues Bett",
-   "teaser": "Im Alltag von Familie Berisha dreht sich alles um die schwerkranke Lira. Weil ihre Betreuung und die Versorgung der anderen drei Kinder anstrengend und teuer sind, bittet die Mutter um Weihnachtshilfe.",
-   "datum": "2026-12-24T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-osterholz/schwerkranke-13-jaehrige-bremerin-braucht-ein-neues-bett-doc88v8pfwc6tw15ypngolu",
-   "erfasst": "2026-12-24T11:59:23.811Z",
-   "themenfeld": "bildung",
-   "score": 35,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder, Familie · ohne Politikbezug",
-   "treffer": [
-    "Kinder",
     "Familie"
    ],
    "ausgeschlossen": false
@@ -13669,118 +13771,6 @@
    "treffer": [
     "Hochwasser"
    ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "2dd00b350f09",
-   "titel": "Schule und Schlachte: Bund gibt 209.000 Euro für Bremer Denkmalschutz",
-   "teaser": "114.000 Euro gehen an die denkmalgerechte Sanierung des Schulzentrums Walle. Außerdem gibt es 95.000 Euro für die Hochwasserschutzmauer an der Kirche St. Martini an der Schlachte.",
-   "datum": "2026-12-10T07:51:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/bremen-denkmalschutz-gebaeude-bund-100.html",
-   "erfasst": "2026-12-10T20:22:52.411Z",
-   "themenfeld": "bildung",
-   "score": 46,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Schule, Hochwasser · ohne Politikbezug",
-   "treffer": [
-    "Schule",
-    "Hochwasser"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "3ef16c8b982f",
-   "titel": "SPD, CDU und FDP Bremerhaven kritisieren Bremer Krankenhausreform",
-   "teaser": "Die Klinikreform im Land Bremen könnte auch Bremerhavener Einrichtungen treffen. Die dortigen Fraktionen von SPD, CDU und FDP fühlen sich schlecht informiert.",
-   "datum": "2026-12-10T07:18:01.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/bremerhaven-krankenhaus-reform-kritik-102.html",
-   "erfasst": "2026-12-10T20:22:52.411Z",
-   "themenfeld": "politik",
-   "score": 58,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: CDU, SPD, FDP, Bremerhaven",
-   "treffer": [
-    "CDU",
-    "SPD",
-    "FDP",
-    "Bremerhaven"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "a30ed2464809",
-   "titel": "Klinikreform: Bremerhavener Koalition fühlt sich schlecht informiert",
-   "teaser": "Die Klinikreform im Land Bremen könnte auch Krankenhäuser in Bremerhaven treffen. Die dortigen Fraktionen von SPD, CDU und FDP wollen eine bessere Abstimmung mit Niedersachsen.",
-   "datum": "2026-12-10T07:17:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/bremerhaven-krankenhaus-reform-kritik-100.html",
-   "erfasst": "2026-12-10T20:22:52.412Z",
-   "themenfeld": "politik",
-   "score": 72,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Koalition, Bremerhaven, CDU, SPD",
-   "treffer": [
-    "Koalition",
-    "Bremerhaven",
-    "CDU",
-    "SPD",
-    "FDP"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "ffb3f325bfca",
-   "titel": "Mehrheit der Radio Bremen Meinungsmelder für Böllerverbot an Silvester",
-   "teaser": "Kurz vor dem Jahreswechsel entbrennt regelmäßig die Debatte über ein Böllerverbot. Unsere Befragung zu einem möglichen Verbot von privatem Feuerwerk hat ein klares Ergebnis.",
-   "datum": "2026-12-10T06:34:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/meinungsmelder-boellerverbot-bremen-silvester-100.html",
-   "erfasst": "2026-12-10T20:22:52.412Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "d0d449d2f3e6",
-   "titel": "Bremer Forensik-Ausbruch: Hatte Kaan H. Helfer im persönlichen Umfeld?",
-   "teaser": "Die Ermittler prüfen mehrere Personen aus dem Umfeld des zeitweise entflohenen Mannes. Das geht auf Antworten auf eine CDU-Anfrage hervor, die buten un binnen vorliegen.",
-   "datum": "2026-12-10T06:23:39.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/ausbruch-forensik-bremen-100.html",
-   "erfasst": "2026-12-10T20:22:52.412Z",
-   "themenfeld": "politik",
-   "score": 13,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Landespolitik · Treffer: CDU",
-   "treffer": [
-    "CDU"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "d24ba4841764",
-   "titel": "Kulturstaatsminister Weimer bekräftigt Entscheidung für Bremen",
-   "teaser": "Wie nicht anders zu erwarten, bleibt es bei Bremen als künftigem kolonialen Erinnerungsort. Die Entscheidung stieß im Kulturausschuss des Bundestags allerdings auf Widerspruch.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Politik",
-   "quelleId": "wk-politik",
-   "link": "https://www.weser-kurier.de/bremen/politik/kulturstaatsminister-weimer-bekraeftigt-entscheidung-fuer-bremen-doc88tplzgroxl1khgk0jke",
-   "erfasst": "2026-12-10T20:22:53.479Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
    "ausgeschlossen": false
   }
  ]
