@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-24T20:55:05.970Z",
+ "stand": "2026-12-25T11:51:23.830Z",
  "quellen": [
   {
    "id": "bub",
    "name": "buten un binnen",
    "ok": true,
-   "anzahl": 10
+   "anzahl": 13
   },
   {
    "id": "wk-bremen",
@@ -51,6 +51,212 @@
   }
  ],
  "meldungen": [
+  {
+   "id": "6cf641c619c9",
+   "titel": "Wann kaufen Bremer ihre Weihnachtsbäume?",
+   "teaser": "Seit Anfang Dezember können in Bremen und der Umgebung Weihnachtsbäume gekauft werden. Wann schlagen die Bremer beim Tannenbaum zu und wie lange bleibt er?",
+   "datum": "2026-12-25T11:55:01.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/weihnachtsbaum-umfrage-weihnachten-100.html",
+   "erfasst": "2026-12-25T11:51:18.559Z",
+   "themenfeld": "umwelt",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Bäume · ohne Politikbezug",
+   "treffer": [
+    "Bäume"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "857b55376718",
+   "titel": "Woher kommt der Weihnachtsbaum – und wie sah er früher in Bremen aus?",
+   "teaser": "Vom protestantischen Geschenkeschub bis zur Riesentanne der Kaufmannsfamilien: Eine Bremer Expertin erklärt, wie aus grünen Zweigen und Naschwerk der Weihnachtsbaum-Klassiker wurde.",
+   "datum": "2026-12-25T11:52:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/tannenbaum-weihnachten-brauch-bremen-100.html",
+   "erfasst": "2026-12-25T11:51:18.566Z",
+   "themenfeld": "sonstiges",
+   "score": 44,
+   "label": "Mittel",
+   "begruendung": "Kein Themenfeld · Grünen-Bezug",
+   "treffer": [
+    "Grüne"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "f10a00695091",
+   "titel": "Bescherung für Bremens Kinos: An den Feiertagen sind die Säle voll",
+   "teaser": "An Weihnachten ins Kino? In Bremen gab es am 24. Dezember nur beschränkt Vorstellungen. An den folgenden Feiertagen gibt es dafür wieder volles Programm – und das dürfte gut angenommen werden.",
+   "datum": "2026-12-25T08:54:33.000Z",
+   "quelle": "Weser-Kurier Politik",
+   "quelleId": "wk-politik",
+   "link": "https://www.weser-kurier.de/bremen/politik/weihnachtskino-in-bremen-kinos-an-den-feiertagen-wohl-gut-besucht-doc890vqts6nko1j8z8r5kx",
+   "erfasst": "2026-12-24T11:59:23.632Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "701f8fa057c3",
+   "titel": "Verein betreibt Bremer Kneipe mit Herz für Werder und Kultur",
+   "teaser": "Seit Mai betreibt der Verein \"Herz:Grün\" die gleichnamige Kneipe im Steintor. Hier werden alle Werderspiele gezeigt, aber auch Konzerte und Lesungen veranstaltet. Auch über Weihnachten ist geöffnet.",
+   "datum": "2026-12-25T08:48:47.000Z",
+   "quelle": "Weser-Kurier",
+   "quelleId": "wk-bremen",
+   "link": "https://www.weser-kurier.de/bremen/wirtschaft/kneipe-im-bremer-steintor-herz-gruen-wird-vom-verein-betrieben-doc88zuz7slwxkyv7gsj81",
+   "erfasst": "2026-12-24T11:59:23.454Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "4c311cac05c1",
+   "titel": "Mit 23 Huskys: Diese Niedersächsin startet bei der Hundeschlitten-WM",
+   "teaser": "Im Landkreis Cuxhaven bereitet sich Lisa Pannenberg auf das härteste Hundeschlittenrennen Europas vor. Bis zu 150 Kilometer ist sie bei der WM in Norwegen unterwegs – pro Tag.",
+   "datum": "2026-12-25T08:24:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/hundeschlitten-rennen-wm-huskies-stinstedt-100.html",
+   "erfasst": "2026-12-25T11:51:18.567Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "a47a1e69f4e1",
+   "titel": "Weihnachten im Dienst: Bremer erzählen vom Arbeiten an Feiertagen",
+   "teaser": "Verkehrsmeister Murat Tüter steuert Bahnen und Pflegerin Melina Cakit versorgt Patienten. Auch an den Feiertagen sorgen die beiden dafür, dass das Leben in Bremen weitergeht.",
+   "datum": "2026-12-25T06:29:46.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/bremen-weihachten-arbeiten-feiertage-bsag-krankenhaus-102.html",
+   "erfasst": "2026-12-25T11:51:18.567Z",
+   "themenfeld": "umwelt",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Verkehr · ohne Politikbezug",
+   "treffer": [
+    "Verkehr"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "4d2535e04b09",
+   "titel": "Darum arbeiten diese Bremer gern an den Weihnachtstagen",
+   "teaser": "Verkehrsmeister Murat Tüter steuert Bahnen und Pflegerin Melina Cakit versorgt Patienten. Auch an den Feiertagen sorgen die beiden dafür, dass das Leben in Bremen weitergeht.",
+   "datum": "2026-12-25T06:29:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-weihachten-arbeiten-feiertage-bsag-krankenhaus-100.html",
+   "erfasst": "2026-12-25T11:51:18.568Z",
+   "themenfeld": "umwelt",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Verkehr · ohne Politikbezug",
+   "treffer": [
+    "Verkehr"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d281b68848ba",
+   "titel": "Wohin viele Bremer über Weihnachten flüchten",
+   "teaser": "Kreuzfahrten, Kanaren, Karibik: Viele Bremerinnen und Bremer verreisen über Weihnachten und Silvester. Doch dieser Urlaub wird zunehmend kurzfristig gebucht, wie eine Umfrage in Bremer Reisebüros zeigt.",
+   "datum": "2026-12-25T06:15:47.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-mitte/viele-bremer-fluechten-ueber-die-festtage-und-gehen-auf-reisen-doc88srkq2ddx015621w9lu",
+   "erfasst": "2026-12-22T12:13:07.777Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "b997b543901b",
+   "titel": "Auch 2027 wird es einen Weihnachtszauber in Borgfeld geben",
+   "teaser": "Auch 2027 soll es in Borgfeld wieder einen Weihnachtszauber geben. Die Veranstalter ziehen eine positive Bilanz und planen im kommenden Jahr noch mehr Attraktionen für Kinder.",
+   "datum": "2026-12-25T05:00:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-borgfeld/borgfelder-weihnachtszauber-2027-wieder-geplant-doc88zy4lcdvntdjr18jeu",
+   "erfasst": "2026-12-25T11:51:19.776Z",
+   "themenfeld": "bildung",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder · ohne Politikbezug",
+   "treffer": [
+    "Kinder"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d3dfac5a51e1",
+   "titel": "Wie der Cannabis-Club Green Relief in Woltmershausen arbeitet",
+   "teaser": "Seit sechs Monaten ist der Cannabis-Social-Club Green Relief in Woltmershausen ansässig. Vor dem Stadtteilbeirat hat Mike Last erläutert, wie der Verein arbeitet und welche Auflagen er einhalten muss.",
+   "datum": "2026-12-25T04:00:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-woltmershausen/bremen-wie-der-cannabis-club-green-relief-in-woltmershausen-arbeitet-doc88uuokxqxgp1e0pi9dt",
+   "erfasst": "2026-12-25T11:51:19.776Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "1880cacfb2c5",
+   "titel": "Kartoffelsalat mit getrockneten Tomaten, Thunfischcreme und Kapern",
+   "teaser": "Kartoffelsalat an Heiligabend – das ist bis heute ­in vielen Familien Tradition, und ebenso war es in der Familie von Koch Guido Albrecht. Sein Rezept passt aber auch gut auf das kalte Büfett an Silvester.",
+   "datum": "2026-12-25T04:00:00.000Z",
+   "quelle": "Weser-Kurier",
+   "quelleId": "wk-bremen",
+   "link": "https://www.weser-kurier.de/ratgeber/essen-und-trinken/rezept-fuer-heiligabend-kartoffelsalat-mit-thunfischcreme-und-kapern-doc890g480scap2mtftjuj",
+   "erfasst": "2026-12-25T11:51:19.451Z",
+   "themenfeld": "bildung",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familien · ohne Politikbezug",
+   "treffer": [
+    "Familien"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d760efdd79b5",
+   "titel": "\"Du hast keine Schuld\": Wo Bremer Kinder Schutz finden",
+   "teaser": "Wenn diese Eingangshalle erzählen könnte, wären es viele Geschichten, sagt Yvonne Busche. Am Anfang stehen oft einfache Fragen. Hast du Hunger? Hast du Durst? Alles andere kann warten.",
+   "datum": "2026-12-25T04:00:00.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-oberneuland/oberneuland-kinder-in-not-finden-im-hermann-hildebrand-haus-schutz-doc890bzeez3qddcyj2lfz",
+   "erfasst": "2026-12-25T11:51:19.776Z",
+   "themenfeld": "bildung",
+   "score": 27,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder · ohne Politikbezug",
+   "treffer": [
+    "Kinder"
+   ],
+   "ausgeschlossen": false
+  },
   {
    "id": "de9906a138f6",
    "titel": "Tafeln versorgen mehr von Armut Betroffene",
@@ -173,7 +379,7 @@
   },
   {
    "id": "b29276dbbc17",
-   "titel": "Dom-Messe unter Sternen: Weihnachten 1945 im kriegszerstörten Bremen",
+   "titel": "So feierten die Menschen 1945 im kriegszerstörten Bremen Weihnachten",
    "teaser": "Das Fest war das erste nach Kriegsende. Die Stadt lag in Trümmern, die Menschen plagte die Not – und im beschädigten Dom begingen die Bremer einen unvergesslichen Gottesdienst.",
    "datum": "2026-12-24T13:36:00.000Z",
    "quelle": "buten un binnen",
@@ -396,22 +602,6 @@
    "ausgeschlossen": false
   },
   {
-   "id": "701f8fa057c3",
-   "titel": "Verein betreibt Bremer Kneipe mit Herz für Werder und Kultur",
-   "teaser": "Seit Mai betreibt der Verein \"Herz:Grün\" die gleichnamige Kneipe im Steintor. Hier werden alle Werderspiele gezeigt, aber auch Konzerte und Lesungen veranstaltet. Auch Heiligabend ist geöffnet.",
-   "datum": "2026-12-24T04:00:00.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/bremen/wirtschaft/kneipe-im-bremer-steintor-herz-gruen-wird-vom-verein-betrieben-doc88zuz7slwxkyv7gsj81",
-   "erfasst": "2026-12-24T11:59:23.454Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
    "id": "fe66f871f832",
    "titel": "Die Festnahme von Osman S. ist mehr als ein Polizeierfolg",
    "teaser": "Acht Monate war der mutmaßliche Schütze auf der Flucht. Seine Festnahme ist mehr als ein Polizeierfolg. Sie hilft gegen ein Gift unserer Zeit, das Misstrauen in den Staat, meint Eva Marie Stegmann.",
@@ -514,24 +704,6 @@
    "begruendung": "Themenfeld Bildung & Familie · Treffer: Familie · ohne Politikbezug",
    "treffer": [
     "Familie"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "f10a00695091",
-   "titel": "Bescherung für Bremens Kinos: An den Feiertagen werden die Säle voll",
-   "teaser": "An Heiligabend ins Kino? In Bremen schließen die Säle am 24. Dezember am frühen Nachmittag. Das reicht aber, damit Großeltern und Kinder die Zeit bis zur Bescherung überbrücken können.",
-   "datum": "2026-12-24T04:00:00.000Z",
-   "quelle": "Weser-Kurier Politik",
-   "quelleId": "wk-politik",
-   "link": "https://www.weser-kurier.de/bremen/politik/weihnachtskino-in-bremen-kinos-an-den-feiertagen-wohl-gut-besucht-doc890vqts6nko1j8z8r5kx",
-   "erfasst": "2026-12-24T11:59:23.632Z",
-   "themenfeld": "bildung",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder · ohne Politikbezug",
-   "treffer": [
-    "Kinder"
    ],
    "ausgeschlossen": false
   },
@@ -2180,22 +2352,6 @@
     "Eltern",
     "Verkehr"
    ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "d281b68848ba",
-   "titel": "Wohin viele Bremer vor Weihnachten flüchten",
-   "teaser": "Kreuzfahrten, Kanaren, Karibik: Viele Bremerinnen und Bremer verreisen über Weihnachten und Silvester. Doch dieser Urlaub wird zunehmend kurzfristig gebucht, wie eine Umfrage in Bremer Reisebüros zeigt.",
-   "datum": "2026-12-22T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-mitte/viele-bremer-fluechten-ueber-die-festtage-und-gehen-auf-reisen-doc88srkq2ddx015621w9lu",
-   "erfasst": "2026-12-22T12:13:07.777Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
    "ausgeschlossen": false
   },
   {
@@ -13625,164 +13781,6 @@
    "label": "Niedrig",
    "begruendung": "Kein Themenfeld",
    "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "1e0fef16d75e",
-   "titel": "Was die ABS so besonders macht",
-   "teaser": "Was tun, wenn es mit der Schule so gar nicht klappt? Die ABS bietet jungen Bremerinnen und Bremern eine zweite Chance auf dem Weg ins Berufsleben.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-walle/allgemeine-berufsbildende-schule-in-bremen-feiert-60-jaehriges-bestehen-doc88sqotns2o61a64l5flp",
-   "erfasst": "2026-12-10T20:22:53.618Z",
-   "themenfeld": "bildung",
-   "score": 27,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Schule · ohne Politikbezug",
-   "treffer": [
-    "Schule"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "0b673d9e6ba1",
-   "titel": "Bänke und Schatten: Mitmach-Projekt will Basketballplatz neu beleben",
-   "teaser": "Der Basketballplatz am Spiel- und Wassergarten soll mehr werden als ein Ort zum Ballspielen. Ein Blick auf die Pläne, bei denen die Menschen im Stadtteil mitentscheiden.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-woltmershausen/bremen-woltmershausen-mitmach-projekt-soll-basketballplatz-beleben-doc88tad9kd42rcsujogm2",
-   "erfasst": "2026-12-10T20:22:53.618Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "53a5eb79241d",
-   "titel": "Ex-Freund droht der Verlobten: Schuss in Bremen vor dem Landgericht",
-   "teaser": "Eine Zeugin hört am Telefon, wie der Ex-Freund ihrer Freundin droht. Kurz danach fällt in Burglesum ein Schuss. Vor dem Landgericht schildern Zeugen nun, was sich in der Kellerstraße abspielte.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-burglesum/schuss-in-burglesum-zeuginnen-schildern-streit-vor-gericht-doc88tofe0483o1e87iolhg",
-   "erfasst": "2026-12-10T20:22:53.618Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "75bb25436820",
-   "titel": "Wie Findorff weitgehend unabhängig von Öl und Gas werden könnte",
-   "teaser": "Ein neues Energiekonzept für Findorff sorgt für Aufsehen. Großwärmepumpen und Klimatürme könnten den Stadtteil unabhängig von Öl und Gas machen. Was die ambitionierten Pläne vorsehen.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-findorff/findorff-waermewende-grosswaermepumpen-und-klimatuerme-statt-gas-und-oel-doc88tptbbjdb8cvrnmdbv",
-   "erfasst": "2026-12-10T20:22:53.618Z",
-   "themenfeld": "umwelt",
-   "score": 35,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Klima, Energie · ohne Politikbezug",
-   "treffer": [
-    "Klima",
-    "Energie"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "5576eb1728f8",
-   "titel": "Umzug des Sozialzentrums von Hemelingen in die Vahr",
-   "teaser": "Bürgerinnen und Bürger in Osterholz und Hemelingen müssen künftig weitere Wege gehen, wenn sie Fragen rund um Unterhalt, Kindergeld und Erziehung haben. Das Sozialzentrum Ost soll umziehen.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-osterholz/bremen-warum-das-sozialzentrum-ost-umziehen-soll-doc88t55onas6o1cvzsn6bu",
-   "erfasst": "2026-12-10T20:22:53.619Z",
-   "themenfeld": "bildung",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Kinder · ohne Politikbezug",
-   "treffer": [
-    "Kinder"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "1160752c28a5",
-   "titel": "TV Eiche Horn nimmt den Abstiegskampf ins Visier",
-   "teaser": "Ein Sieg und eine Niederlage. Damit überwintert der TV Eiche Horn auf Rang sieben, doch der Abstand zur Abstiegszone ist trügerisch. Trainer Ehrenfried weiß, woran sein Team in der Winterpause arbeiten muss.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-horn-lehe/2-floorball-bundesliga-eiche-horn-nimmt-abstiegskampf-ins-visier-doc88t5mvlglcp6toyjg31",
-   "erfasst": "2026-12-10T20:22:53.619Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "419421286620",
-   "titel": "Das gehört hier aber nicht hin: Invasive Arten in Hemelingen",
-   "teaser": "Invasive Arten breiten sich auch in Hemelingen aus. Diese Pflanzen- und Tierarten stehen unter besonderer Beobachtung der Behörden, denn einige gefährden Straßen, Häuser und den Hochwasserschutz.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-hemelingen/bremen-diese-invasiven-arten-bedrohen-strassen-haeuser-und-seen-doc88sm7m82auf1c4r53dxv",
-   "erfasst": "2026-12-10T20:22:53.619Z",
-   "themenfeld": "umwelt",
-   "score": 27,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Hochwasser · ohne Politikbezug",
-   "treffer": [
-    "Hochwasser"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "5c46c0836273",
-   "titel": "Beschwerden über Schwerlastverkehr in Bremer Bismarckstraße",
-   "teaser": "Die Bismarckstraße ist eine der Hauptverkehrsstraßen Bremens. Ein Anwohner beklagt nun den zunehmenden Schwerlastverkehr. Das Amt für Straßen und Verkehr bestätigt seine Wahrnehmung.",
-   "datum": "2026-12-10T04:00:00.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/beschwerden-ueber-schwerlastverkehr-in-der-bremer-bismarckstrasse-doc88mlqi2yzc016ljbs7n8",
-   "erfasst": "2026-12-10T20:22:53.619Z",
-   "themenfeld": "umwelt",
-   "score": 27,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Verkehr · ohne Politikbezug",
-   "treffer": [
-    "Verkehr"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "a66a9a5680d3",
-   "titel": "Bürgerschaft steht zu Vertiefung der Außenweser",
-   "teaser": "Ein Parteitagsbeschluss der Grünen hatte für Irritationen gesorgt: Gilt das Bekenntnis zur Vertiefung der Außenweser noch? Ja, es gilt. Darüber herrschte am Mittwoch in der Bürgerschaft Einigkeit.",
-   "datum": "2026-12-09T18:44:41.000Z",
-   "quelle": "Weser-Kurier Politik",
-   "quelleId": "wk-politik",
-   "link": "https://www.weser-kurier.de/bremen/politik/bremische-buergerschaft-bekenntnis-zur-vertiefung-der-aussenweser-doc88ttvta7at51m2vr32in",
-   "erfasst": "2026-12-10T20:22:53.479Z",
-   "themenfeld": "politik",
-   "score": 70,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft · Grünen-Bezug",
-   "treffer": [
-    "Bürgerschaft",
-    "Grüne"
-   ],
    "ausgeschlossen": false
   }
  ]
