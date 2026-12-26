@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-26T11:20:13.853Z",
+ "stand": "2026-12-26T19:46:49.073Z",
  "quellen": [
   {
    "id": "bub",
    "name": "buten un binnen",
    "ok": true,
-   "anzahl": 13
+   "anzahl": 14
   },
   {
    "id": "wk-bremen",
@@ -51,6 +51,123 @@
   }
  ],
  "meldungen": [
+  {
+   "id": "5bdc952a3f2b",
+   "titel": "Wo kommt Videoüberwachung in Bremen zum Einsatz?",
+   "teaser": "Am Hauptbahnhof, dem Ziegenmarkt, am Vegesacker Bahnhof und in Gröpelingen wird rund um die Uhr gefilmt. Die Polizei sieht weniger schwere Straftaten und mehr Beweise.",
+   "datum": "2026-12-26T18:00:47.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/videoueberwachung-bremen-kriminalbelastete-orte-100.html",
+   "erfasst": "2026-12-26T19:46:43.227Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "79978dabc175",
+   "titel": "Diese 4 Bremer Orte überwacht die Polizei rund um die Uhr mit Kameras",
+   "teaser": "Unter anderem der Hauptbahnhof und Ziegenmarkt stehen ständig unter Kameraaufsicht. Die Polizei sieht Verbesserungen, Bremens Datenschutzbeauftragter fordert bessere Technik.",
+   "datum": "2026-12-26T18:00:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-video-ueberwachung-polizei-zahlen-100.html",
+   "erfasst": "2026-12-26T19:46:43.235Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "f5c18c3ec34d",
+   "titel": "Weihnachten in Trauer: \"Es wird nie wieder wie früher\"",
+   "teaser": "Wenn ein geliebter Mensch fehlt, fühlt sich Weihnachten anders an. Bestatter Erik Wrede spricht über Trauer, Erinnerungen und neue Traditionen.",
+   "datum": "2026-12-26T15:20:30.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/trauer-weihnachten-100.html",
+   "erfasst": "2026-12-26T19:46:43.237Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "53f1c7abcc65",
+   "titel": "Trauern an Weihnachten: So können Fest und Feiertage trotzdem guttun",
+   "teaser": "Wenn an den Feiertagen ein geliebter Mensch fehlt, fühlt sich Weihnachten anders an. Ein Bestatter spricht über Trauer, Erinnerungen und neue Traditionen.",
+   "datum": "2026-12-26T15:19:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-trauer-weihnachten-feiertage-100.html",
+   "erfasst": "2026-12-26T19:46:43.237Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "bec3c7d7c737",
+   "titel": "Mehrere Autos müssen Falschfahrer auf A28 ausweichen",
+   "teaser": "Der Geisterfahrer war zwischen Ganderkesee und Hude unterwegs. Um kurz nach 8 Uhr gingen bei der Polizei mehrere Meldungen ein. Es gab keine Verletzten.",
+   "datum": "2026-12-26T13:15:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/geisterfahrer-autobahn-hude-ganderkesee-100.html",
+   "erfasst": "2026-12-26T19:46:43.237Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "64f92c23568c",
+   "titel": "Chance auf weiße Weihnachten könnte in Bremen auf 3 Prozent sinken",
+   "teaser": "Ein Bremerhavener Klimaforscher hat die Szenarien durchgerechnet: Wenn sich die politische Ausgangslage nicht ändert, sinkt die Wahrscheinlichkeit für Schnee immer weiter.",
+   "datum": "2026-12-26T12:47:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/weisse-wehnachten-schnee-bremerhaven-wann-100.html",
+   "erfasst": "2026-12-26T19:46:43.237Z",
+   "themenfeld": "umwelt",
+   "score": 29,
+   "label": "Mittel",
+   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Klima, Bremerhaven",
+   "treffer": [
+    "Klima",
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "35710f23f2d7",
+   "titel": "Weiße Weihnachten in Bremen? Wie die Chancen dafür in Zukunft stehen",
+   "teaser": "Kaum eine Weihnachtskarte kommt ohne Schneemotiv aus. Dabei gab es selbst früher eher selten Schnee zum Fest. Und künftig? Ein Bremerhavener Forscher gibt einen Ausblick.",
+   "datum": "2026-12-26T12:34:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/weisse-wehnachten-schnee-bremerhaven-wann-102.html",
+   "erfasst": "2026-12-26T19:46:43.238Z",
+   "themenfeld": "politik",
+   "score": 13,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
   {
    "id": "c622afb39ed4",
    "titel": "2 Autos müssen einem Falschfahrer auf der A28 ausweichen",
@@ -126,6 +243,24 @@
    "quelleId": "bub",
    "link": "https://www.butenunbinnen.de/nachrichten/autos-brand-bremerhaven-100.html",
    "erfasst": "2026-12-26T11:20:08.735Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "5cfcab4bbf6c",
+   "titel": "Feuerwehr löscht brennende Autos in Bremerhaven",
+   "teaser": "In Bremerhaven-Lehe standen zwei Autos in Flammen. Scheiben eines angrenzenden Hauses gingen zu Bruch. Die Feuerwehr verhindern, dass sich der Brand ausbreitete.",
+   "datum": "2026-12-26T08:00:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/autos-brand-bremerhaven-feuerwehr-100.html",
+   "erfasst": "2026-12-26T19:46:43.238Z",
    "themenfeld": "politik",
    "score": 19,
    "label": "Niedrig",
@@ -13629,140 +13764,6 @@
    "treffer": [
     "Kinder"
    ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "8e41267735b0",
-   "titel": "Großprojekt kommt 2027: Bahnstrecke in Bremen wird zur Baustelle",
-   "teaser": "Die Deutsche Bahn saniert die Strecke zwischen Bremen und Bremerhaven doch schon im kommenden Jahr. Pendler müssen sich auf Vollsperrungen einstellen.",
-   "datum": "2026-12-10T12:52:14.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/bremen/grossprojekt-kommt-2027-bahnstrecke-in-bremen-wird-zur-xxl-baustelle-doc88qk28vc0z7myare3em",
-   "erfasst": "2026-12-10T20:22:53.343Z",
-   "themenfeld": "politik",
-   "score": 13,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
-   "treffer": [
-    "Bremerhaven"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "322749a2f477",
-   "titel": "Ärztekammer begrüßt Widerspruchsregelung für Organspenden",
-   "teaser": "Ab 2030 ist jeder Erwachsene automatisch Organspender, außer er widerspricht.",
-   "datum": "2026-12-10T12:20:58.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/organspende-110.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "776a55c00549",
-   "titel": "Wir wollten wissen: Organspende als Regel – was denken Sie?",
-   "teaser": "Ab 2030 soll jeder Erwachsene potenziell Organspender sein – es sei denn, er widerspricht ausdrücklich. Das hat der Bundestag beschlossen. Die Befragung ist abgelaufen.",
-   "datum": "2026-12-10T12:10:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/meinungsmelder-umfrage-organspende-100.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "3dce34742bfd",
-   "titel": "Bremer Werk gesichert? Mercedes-Beschäftigte stimmen für Kompromiss",
-   "teaser": "Das sogenannte Zukunftspaket sieht unter anderem längere Arbeitszeiten ohne zusätzlichen Lohn vor. Nun muss noch der Aufsichtsrat der Vereinbarung zustimmen.",
-   "datum": "2026-12-10T12:02:47.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/bremen-mercedes-werk-abstimmung-mitglieder-102.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "17c970193a3f",
-   "titel": "Mercedes in Bremen gesichert? Mitarbeiter stimmen Kompromiss zu",
-   "teaser": "Das sogenannte Zukunftspaket sieht unter anderem längere Arbeitszeiten ohne zusätzlichen Lohn vor. Nun muss noch der Aufsichtsrat der Vereinbarung zustimmen.",
-   "datum": "2026-12-10T12:02:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/bremen-mercedes-werk-abstimmung-mitglieder-100.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "877539e65d44",
-   "titel": "\"Keine Zusammenarbeit\": Wie Bremen mit AfD-Mann Siegmund umgeht",
-   "teaser": "Zum Start der Ministerpräsidentenkonferenz wird klar: Sachsen-Anhalts neuer Regierungschef Ulrich Siegmund (AfD) wird weitgehend isoliert sein.",
-   "datum": "2026-12-10T11:57:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/ministerpraesident-siegmund-afd-bovenschulte-bremen-100.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "politik",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Landespolitik · Treffer: AfD",
-   "treffer": [
-    "AfD"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "e478a1a45dda",
-   "titel": "\"Keine Zusammenarbeit\": Wie Bremen mit AfD-Mann Siegmund umgeht",
-   "teaser": "Zum Start der Ministerpräsidentenkonferenz wird klar: Sachsen-Anhalts neuer Regierungschef Ulrich Siegmund (AfD) wird weitgehend isoliert sein.",
-   "datum": "2026-12-10T11:44:18.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/siegmund-mpk-102.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "politik",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Landespolitik · Treffer: AfD",
-   "treffer": [
-    "AfD"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "c263efb69204",
-   "titel": "Unbekannte attackieren Frau und ihren Neffen in Bremen-Vegesack",
-   "teaser": "Zwei unbekannte Männer haben in Bremen-Vegesack eine 38-Jährige und ihren 18-jährigen Neffen angegriffen und verletzt. Die Polizei ermittelt zu den Hintergründen.",
-   "datum": "2026-12-10T11:23:44.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-vegesack/bremen-vegesack-unbekannte-attackieren-frau-und-ihren-neffen-doc88u7x63hrxec8cysito",
-   "erfasst": "2026-12-10T20:22:53.618Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
    "ausgeschlossen": false
   }
  ]
