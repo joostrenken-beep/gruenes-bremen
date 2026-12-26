@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-25T20:57:42.270Z",
+ "stand": "2026-12-26T11:20:13.853Z",
  "quellen": [
   {
    "id": "bub",
    "name": "buten un binnen",
    "ok": true,
-   "anzahl": 10
+   "anzahl": 13
   },
   {
    "id": "wk-bremen",
@@ -52,6 +52,172 @@
  ],
  "meldungen": [
   {
+   "id": "c622afb39ed4",
+   "titel": "2 Autos müssen einem Falschfahrer auf der A28 ausweichen",
+   "teaser": "Der Geisterfahrer war zwischen Ganderkesee und Hude unterwegs. Um kurz nach 8 Uhr gingen bei der Polizei mehrere Meldungen ein. Es gab keine Verletzten.",
+   "datum": "2026-12-26T11:33:53.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/falschfahrer-100.html",
+   "erfasst": "2026-12-26T11:20:08.728Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "597739ba56e5",
+   "titel": "Weihnachtspaket kommt zu spät oder ist weg? Diese Rechte haben Sie",
+   "teaser": "Rund um Weihnachten werden mehr Pakete versandt als üblich. Doch nicht immer läuft alles glatt. Wo Sie bestellt haben, macht einen deutlichen Unterschied.",
+   "datum": "2026-12-26T11:23:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/pakete-verschwunden-weihnachten-bremen-rechte-100.html",
+   "erfasst": "2026-12-26T11:20:08.733Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "69b37c347706",
+   "titel": "2 Autos müssen einem Falschfahrer auf der A28 ausweichen",
+   "teaser": "Der Geisterfahrer war zwischen Ganderkesee und Hude unterwegs. Um kurz nach 8 Uhr gingen bei der Polizei mehrere Meldungen ein. Es gab keine Verletzten.",
+   "datum": "2026-12-26T11:15:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/geisterfahrer-autobahn-beinahe-unfaelle-ganderkesee-100.html",
+   "erfasst": "2026-12-26T11:20:08.734Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "0f93d1cd08af",
+   "titel": "2 Autos brennen in Bremerhaven – Haus bleibt verschont",
+   "teaser": "In Bremerhaven-Lehe standen zwei Autos in Flammen. Scheiben eines angrenzenden Hauses gingen zu Bruch. Die Feuerwehr konnte aber verhindern, dass sich der Brand ausbreitete.",
+   "datum": "2026-12-26T08:16:08.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/auto-brand-bremerhaven-100.html",
+   "erfasst": "2026-12-26T11:20:08.735Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d85bc6fb43fe",
+   "titel": "2 Autos brennen in Bremerhaven – Haus bleibt verschont",
+   "teaser": "In Bremerhaven-Lehe standen zwei Autos in Flammen. Scheiben eines angrenzenden Hauses gingen zu Bruch. Die Feuerwehr konnte aber verhindern, dass sich der Brand ausbreitete.",
+   "datum": "2026-12-26T08:00:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/autos-brand-bremerhaven-100.html",
+   "erfasst": "2026-12-26T11:20:08.735Z",
+   "themenfeld": "politik",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Landespolitik · Treffer: Bremerhaven",
+   "treffer": [
+    "Bremerhaven"
+   ],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "db945da811eb",
+   "titel": "\"Unbeschreiblich\": Bremer Forscher überwintert in der Antarktis",
+   "teaser": "Der Geophysiker Luca Giere verbringt 14 Monate auf der deutschen Forschungsstation in der Antarktis. Noch herrscht dort Hochbetrieb, das wird sich aber bald ändern.",
+   "datum": "2026-12-26T07:59:10.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/audios/bremen-bremerhaven-awi-antarktis-winter-102.html",
+   "erfasst": "2026-12-26T11:20:08.736Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "ddb7fb9fe09c",
+   "titel": "14 Monate im Eis: Bremer Forscher überwintert in der Antarktis",
+   "teaser": "Noch herrscht auf der AWI-Forschungsstation am Südpol Hochbetrieb. Bald reisen die meisten Wissenschaftler ab. Geophysiker Luca Giere ist einer, der bleibt.",
+   "datum": "2026-12-26T07:44:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/bremen-bremerhaven-awi-antarktis-winter-100.html",
+   "erfasst": "2026-12-26T11:20:08.736Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "abcda284531d",
+   "titel": "\"Hardrock-Nacht\" und \"Dark Christmas\": Die besten Bilder des Abends",
+   "teaser": "Im Aladin-Tivoli-Komplex in Bremen wurde am ersten Weihnachtstag kräftig gefeiert. Die \"Hardrock-Nacht\" und \"Dark Christmas\" boten Musik für jeden Geschmack. Unsere Fotostrecke.",
+   "datum": "2026-12-26T07:06:25.000Z",
+   "quelle": "Weser-Kurier Stadtteile",
+   "quelleId": "wk-stadtteile",
+   "link": "https://www.weser-kurier.de/bremen/stadtteil-hemelingen/hardrock-nacht-und-dark-christmas-die-besten-bilder-aus-bremen-doc892civ50z9drpvbk9hz",
+   "erfasst": "2026-12-26T11:20:09.757Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "42ee13085dfa",
+   "titel": "Wo auf Niedersachsens Autobahnen 2027 größere Baustellen anstehen",
+   "teaser": "Auf A1, A2, A7 und A36 wird 2027 gebaut. Pendler aus Bremen und dem Umland brauchen starke Nerven – können aber auch auf fertig gewordene Strecken hoffen.",
+   "datum": "2026-12-26T06:43:00.000Z",
+   "quelle": "buten un binnen",
+   "quelleId": "bub",
+   "link": "https://www.butenunbinnen.de/nachrichten/niedersachsen-autobahnen-baustellen-ausblick-100.html",
+   "erfasst": "2026-12-25T20:57:36.987Z",
+   "themenfeld": "sonstiges",
+   "score": 0,
+   "label": "Niedrig",
+   "begruendung": "Kein Themenfeld",
+   "treffer": [],
+   "ausgeschlossen": false
+  },
+  {
+   "id": "d4595299269f",
+   "titel": "Diese Bremer Firma sorgt dafür, dass Retter sicher retten können",
+   "teaser": "Das Bremer Familienunternehmen Domeyer rüstet Feuerwehren aus, vom Uniformknopf bis zum Fahrzeug. Wartung und Prüfungen gehören ebenfalls zum Angebot, damit die Technik einsatzbereit bleibt.",
+   "datum": "2026-12-26T06:39:34.000Z",
+   "quelle": "Weser-Kurier",
+   "quelleId": "wk-bremen",
+   "link": "https://www.weser-kurier.de/bremen/wirtschaft/bremen-domeyer-ruestet-feuerwehr-und-kreuzfahrtschiffe-aus-doc88zxu51ezs4h6ifblz3",
+   "erfasst": "2026-12-24T11:59:23.454Z",
+   "themenfeld": "bildung",
+   "score": 19,
+   "label": "Niedrig",
+   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familien · ohne Politikbezug",
+   "treffer": [
+    "Familien"
+   ],
+   "ausgeschlossen": false
+  },
+  {
    "id": "066a7a0bce6f",
    "titel": "Ein Geschenk, das nichts kostet: Die Bremer Domglocken",
    "teaser": "Zwischen Weihnachtstrubel und Alltag kann ein Moment des Innehaltens guttun. Der Klang der Bremer Domglocken ist ein besonderes Geschenk, meint unsere Gastautorin Lyudmila Chakarova.",
@@ -65,24 +231,6 @@
    "label": "Niedrig",
    "begruendung": "Kein Themenfeld",
    "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "42ee13085dfa",
-   "titel": "Wo auf Niedersachsens Autobahnen 2027 größere Baustellen anstehen",
-   "teaser": "Auf Autobahnen im Bremer Umland und darüber hinaus müssen Verkehrsteilnehmer im neuen Jahr hier und da mit Behinderungen rechnen. Es gibt aber auch gute Nachrichten.",
-   "datum": "2026-12-25T18:53:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/niedersachsen-autobahnen-baustellen-ausblick-100.html",
-   "erfasst": "2026-12-25T20:57:36.987Z",
-   "themenfeld": "umwelt",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Verkehr · ohne Politikbezug",
-   "treffer": [
-    "Verkehr"
-   ],
    "ausgeschlossen": false
   },
   {
@@ -701,24 +849,6 @@
    "label": "Niedrig",
    "begruendung": "Kein Themenfeld",
    "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "d4595299269f",
-   "titel": "Diese Bremer Firma sorgt dafür, dass Retter sicher retten können",
-   "teaser": "Das Bremer Familienunternehmen Domeyer rüstet Feuerwehren aus, vom Uniformknopf bis zum Fahrzeug. Wartung und Prüfungen gehören ebenfalls zum Angebot, damit die Technik einsatzbereit bleibt.",
-   "datum": "2026-12-24T04:00:00.000Z",
-   "quelle": "Weser-Kurier",
-   "quelleId": "wk-bremen",
-   "link": "https://www.weser-kurier.de/bremen/wirtschaft/bremen-domeyer-ruestet-feuerwehr-und-kreuzfahrtschiffe-aus-doc88zxu51ezs4h6ifblz3",
-   "erfasst": "2026-12-24T11:59:23.454Z",
-   "themenfeld": "bildung",
-   "score": 19,
-   "label": "Niedrig",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Familien · ohne Politikbezug",
-   "treffer": [
-    "Familien"
-   ],
    "ausgeschlossen": false
   },
   {
@@ -13633,144 +13763,6 @@
    "label": "Niedrig",
    "begruendung": "Kein Themenfeld",
    "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "c60cc6ca8ced",
-   "titel": "Scharfe Handgranate auf Firmengelände in Oyten gefunden",
-   "teaser": "Die Handgranate wurde zunächst gesichert und anschließend auf einem nahegelegenen Feld kontrolliert gesprengt. Die Hintergründe zum Fund sind derzeit noch unklar.",
-   "datum": "2026-12-10T10:58:43.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/handgranate-oyten-fund-polizei-102.html",
-   "erfasst": "2026-12-10T20:22:52.410Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "8c2c993a5577",
-   "titel": "Mögliche Verbindung nach Bremen: Scharfe Granate in Oyten gefunden",
-   "teaser": "Die Handgranate wurde auf einem Firmengelände entdeckt und kontrolliert gesprengt. Es gibt Vermutungen, dass der Fund mit Schüssen in Bremen-Mahndorf zusammenhängen könnte.",
-   "datum": "2026-12-10T10:58:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/handgranate-oyten-fund-polizei-100.html",
-   "erfasst": "2026-12-10T20:22:52.411Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "532bdc188a78",
-   "titel": "Magen-Darm-Welle legt Grundschule in Bremen lahm",
-   "teaser": "47 Kinder und 7 Mitarbeitende sind an der Schule in Horn krank. Tagelang gab es Online-Unterricht und Notbetreuung. Am Donnerstag soll der Präsenzunterricht wieder starten.",
-   "datum": "2026-12-10T10:31:00.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/nachrichten/krankheit-ausbruch-bremen-horn-grundschule-100.html",
-   "erfasst": "2026-12-08T16:02:19.389Z",
-   "themenfeld": "bildung",
-   "score": 60,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Bildung & Familie · Treffer: Schule, Unterricht, Kinder · ohne Politikbezug",
-   "treffer": [
-    "Schule",
-    "Unterricht",
-    "Kinder"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "cde0bf0195db",
-   "titel": "Olympiasieger Matthias Steiner eröffnet Bremer Sixdays 2027",
-   "teaser": "Olympiasieger Matthias Steiner wird die kommende Jubiläumsausgabe der Bremer Sixdays 2027 eröffnen. Worauf sich Fans zum Startschuss noch freuen dürfen.",
-   "datum": "2026-12-10T10:25:47.000Z",
-   "quelle": "Weser-Kurier Stadtteile",
-   "quelleId": "wk-stadtteile",
-   "link": "https://www.weser-kurier.de/bremen/stadtteil-findorff/bremer-sixdays-2027-olympiasieger-matthias-steiner-eroeffnet-doc88u766npvu9185xquejf",
-   "erfasst": "2026-12-10T20:22:53.618Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "37886e0e52da",
-   "titel": "Demokratie verteidigen - mit sicheren Institutionen und klarer Politik",
-   "teaser": "Die Bürgerschaft hat heute viele Maßnahmen gegen Angriffe auf unsere demokratischen Strukturen beschlossen",
-   "datum": "2026-12-10T10:00:00.000Z",
-   "quelle": "Grüne Bürgerschaftsfraktion",
-   "quelleId": "gruene-fraktion",
-   "link": "https://gruene-fraktion-bremen.de/presse/pressemitteilungen/demokratie-verteidigen-mit-sicheren-institutionen-und-klarer-politik",
-   "erfasst": "2026-12-11T21:31:51.180Z",
-   "themenfeld": "politik",
-   "score": 58,
-   "label": "Hoch",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Bürgerschaft · Grünen-Quelle",
-   "treffer": [
-    "Bürgerschaft"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "d287d4b58dba",
-   "titel": "Bremer Feuerwehr rettet 2 Menschen aus brennendem Reihenhaus",
-   "teaser": "Das Feuer brach in einem Haus in Walle aus. Ob die beiden geretteten Personen verletzt sind, ist noch unklar. Sie wurden über eine Drehleiter in Sicherheit gebracht.",
-   "datum": "2026-12-10T08:35:35.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/bremen-walle-feuer-brand-feuerwehr-102.html",
-   "erfasst": "2026-12-10T20:22:52.411Z",
-   "themenfeld": "sonstiges",
-   "score": 0,
-   "label": "Niedrig",
-   "begruendung": "Kein Themenfeld",
-   "treffer": [],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "72ce27f1b5af",
-   "titel": "Die Landtagssitzung wird wie gewohnt um 10 Uhr fortgesetzt, seid live dabei: sohub.io/a2g7",
-   "teaser": "Die Landtagssitzung wird wie gewohnt um 10 Uhr fortgesetzt, seid live dabei: sohub.io/a2g7",
-   "datum": "2026-12-10T08:16:06.000Z",
-   "quelle": "Bremische Bürgerschaft",
-   "quelleId": "buergerschaft",
-   "link": "https://social.bund.de/@HBBuergerschaft/117761020164126010",
-   "erfasst": "2026-12-10T20:22:55.798Z",
-   "themenfeld": "politik",
-   "score": 44,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Landespolitik · Treffer: Landtag · Grünen-Quelle",
-   "treffer": [
-    "Landtag"
-   ],
-   "ausgeschlossen": false
-  },
-  {
-   "id": "5118b1f30831",
-   "titel": "Bund gibt mehr als 200.000 Euro für Denkmalschutz in Bremen frei",
-   "teaser": "114.000 Euro gehen an die denkmalgerechte Sanierung des Schulzentrums Walle. Außerdem gibt es 95.000 Euro für die Hochwasserschutzmauer an der Kirche St. Martini an der Schlachte.",
-   "datum": "2026-12-10T07:51:39.000Z",
-   "quelle": "buten un binnen",
-   "quelleId": "bub",
-   "link": "https://www.butenunbinnen.de/audios/bremen-denkmalschutz-gebaeude-bund-102.html",
-   "erfasst": "2026-12-10T20:22:52.411Z",
-   "themenfeld": "umwelt",
-   "score": 27,
-   "label": "Mittel",
-   "begruendung": "Themenfeld Umwelt & Klima · Treffer: Hochwasser · ohne Politikbezug",
-   "treffer": [
-    "Hochwasser"
-   ],
    "ausgeschlossen": false
   }
  ]
