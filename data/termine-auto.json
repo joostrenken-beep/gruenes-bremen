@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-27T11:29:30.588Z",
+ "stand": "2026-12-27T20:14:32.308Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
    "name": "Grüne Bremen – Termine",
    "ok": true,
-   "anzahl": 74
+   "anzahl": 75
   }
  ],
  "termine": [
@@ -63,6 +63,14 @@
    "titel": "Grüne Sprechstunde Mitte/Östliche Vorstadt",
    "start": "2027-01-13T17:30:00",
    "ende": "2027-01-13T19:30:00",
+   "quelle": "Grüne Bremen – Termine"
+  },
+  {
+   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-neustadt/",
+   "ort": "Alten Post; Meyerstr. 38/40, 28201 Bremen",
+   "titel": "Stadtteilgruppe Neustadt",
+   "start": "2027-01-13T18:00:00",
+   "ende": "2027-01-13T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
