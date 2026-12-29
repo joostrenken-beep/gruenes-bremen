@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T13:10:52.478Z",
+ "stand": "2026-12-29T21:57:05.626Z",
  "quellen": [
   {
    "id": "gruene-lv-termine",
@@ -34,17 +34,17 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/lag-klima-energie-7/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Klima & Energie",
+   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-horn-lehe-2/",
+   "ort": "Andreasgemeinde in Horn-Lehe",
+   "titel": "Stadtteilgruppe Horn-Lehe",
    "start": "2027-01-11T19:00:00",
    "ende": "2027-01-11T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/stadtteilgruppe-horn-lehe-2/",
-   "ort": "Andreasgemeinde in Horn-Lehe",
-   "titel": "Stadtteilgruppe Horn-Lehe",
+   "link": "https://gruene-bremen.de/termine/lag-klima-energie-7/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Klima & Energie",
    "start": "2027-01-11T19:00:00",
    "ende": "2027-01-11T21:00:00",
    "quelle": "Grüne Bremen – Termine"
@@ -90,17 +90,17 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/lag-wirtschaft-finanzen-3/",
-   "ort": "Grüne Landesgeschäftsstelle",
-   "titel": "LAG Wirtschaft & Finanzen",
+   "link": "https://gruene-bremen.de/termine/kreisvorstandssitzung-links-der-weser-6/",
+   "ort": "Ort auf Nachfrage",
+   "titel": "Kreisvorstandssitzung Links der Weser",
    "start": "2027-01-14T19:00:00",
    "ende": "2027-01-14T21:00:00",
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/kreisvorstandssitzung-links-der-weser-6/",
-   "ort": "Ort auf Nachfrage",
-   "titel": "Kreisvorstandssitzung Links der Weser",
+   "link": "https://gruene-bremen.de/termine/lag-wirtschaft-finanzen-3/",
+   "ort": "Grüne Landesgeschäftsstelle",
+   "titel": "LAG Wirtschaft & Finanzen",
    "start": "2027-01-14T19:00:00",
    "ende": "2027-01-14T21:00:00",
    "quelle": "Grüne Bremen – Termine"
@@ -194,9 +194,9 @@
    "quelle": "Grüne Bremen – Termine"
   },
   {
-   "link": "https://gruene-bremen.de/termine/wahlversammlung-bremerhaven/",
-   "ort": "Grünes Büro Bremerhaven",
-   "titel": "Wahlversammlung Bremerhaven",
+   "link": "https://gruene-bremen.de/termine/wahlversammlungen-bremerhaven/",
+   "ort": "Grünes Büro Bremerhaven, Bürgermeister-Smidt-Straße 137, 27568 Bremerhaven",
+   "titel": "Wahlversammlungen Bremerhaven",
    "start": "2027-01-23T11:00:00",
    "ende": "2027-01-23T18:00:00",
    "quelle": "Grüne Bremen – Termine"
